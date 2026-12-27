@@ -8,9 +8,10 @@
 
 ---
 
-## 1. Key Constraints (from `ICC '27 Pre-Case.pdf` Page 26)
-- **Max 10 content slides** (excluding Intro, **Mandatory Executive Summary**, Thank You, and Appendix).
-- **Mandatory Executive Summary slide** — judges form their first impression here.
+## 1. Key Constraints (Strict 10-Slide Total Deck Cap)
+- **Team target: 10 slides TOTAL** (including Intro, Executive Summary, main content, and Thank You) — **only Appendix sits outside the 10 slides.**
+- **Note:** PDF p. 26 technically permits 10 *content* slides + uncounted front/back, so keeping the whole main deck to **10 crisp slides** makes it tighter, punchier, and easy for Round 1 judges to finish fast.
+- **Mandatory Executive Summary slide** — Slide 2, where judges form their first impression.
 - **Submission format:** Both **PPTX and PDF** mailed to `iccsubmissions2027@bclub.org.in`.
 - **Evaluation Criteria:** *(1) Quality of Analysis, (2) Creativity, (3) Feasibility of the Solution, (4) Overall Presentation.*
 
@@ -26,26 +27,35 @@
 
 ---
 
-## 3. Exact 10-Slide Deck Blueprint
+## 3. Exact 10-Slide Total Deck Blueprint
 | Slide | Owner | Core Purpose / Visual |
 |---|---|---|
-| *Intro* | Ipsita | Clean title slide (Team, ICC '27, Date) |
-| **Exec Sum** *(Mandatory, Uncounted)* | **Prithvi** + Ipsita | 1-page thesis + 3-pillar summary + FY26→FY27 headline KPI strip |
-| **Slide 1** | **Shagnik** + Ipsita | Context & "Consolidation Illusion" (Group `+18%` vs. Core `−19%`) + Debt/Equity flip |
-| **Slide 2** | **Shagnik** + Ashraful | Q1 — 6-Business Portfolio Triage (**2×2 Matrix**) |
-| **Slide 3** | **Shagnik** + Ashraful | Q1 — Flipkart Minutes & Dark-Store Economics (Fig. 10 logic) |
-| **Slide 4** | **Shagnik** + Ashraful | Q1 — EBITDA Bridge (`−₹5,891 cr → ≥₹0 cr`) & Debt/Asset Plan |
-| **Slide 5** | **Prithvi** + Ashraful | Q2 — Permanent Revenue-Mix Shift (Fig. 6) & Competitor Table |
-| **Slide 6** | **Prithvi** | Q2 — 3-Tribe Fee Architecture, Credit Stance & GST Mitigation |
-| **Slide 7** | **Prithvi** + Ashraful | Q2 — Per-Order Economics Waterfall & Balanced Scorecard KPIs |
-| **Slide 8** | **Srijit** + Ipsita | Q3 — Retention Crisis (Fig. 4) & Ecosystem Loyalty Spine (`Black`) |
-| **Slide 9** | **Srijit** | Q3 — Journey Friction Fixes, 2-Phase AI Roadmap & 3 Segments |
-| **Slide 10** | **Prithvi** + Ipsita | Governance, Risks & Rohit Bhagat's 100-Day Transition Plan |
-| *Back* | All | Thank You + **Appendix** (P&L tables, valuation math, sensitivity tables, full source index) |
+| **Slide 1** | **Ipsita** | Title / Intro slide (Team, ICC '27, Date) |
+| **Slide 2** | **Prithvi** + Ipsita | **Mandatory Executive Summary** — 1-page thesis + 3-pillar summary + FY26→FY27 KPI strip |
+| **Slide 3** | **Shagnik** + Ipsita | Context & "Consolidation Illusion" (Group `+18%` vs. Core `−19%`) + Debt/Equity flip |
+| **Slide 4** | **Shagnik** + Ashraful | Q1 — 6-Business Portfolio Triage (**2×2 Matrix**) + compact **Minutes Dark-Store Box** |
+| **Slide 5** | **Shagnik** + Ashraful | Q1 — EBITDA Bridge (`−₹5,891 cr → ≥₹0 cr`) & Debt/Asset Plan |
+| **Slide 6** | **Prithvi** + Ashraful | Q2 — Revenue-Mix Pivot (Fig. 6) + **3-Tribe Fee Architecture**, Credit & GST Fix |
+| **Slide 7** | **Prithvi** + Ashraful | Q2 — Per-Order Economics Waterfall (`₹1,500` & `₹600`) & Balanced KPIs |
+| **Slide 8** | **Srijit** + Ipsita | Q3 — Retention Crisis (Fig. 4) + Ecosystem Loyalty Spine (`Black`) + 2-Phase AI & 3 Segments |
+| **Slide 9** | **Prithvi** + Ipsita | Governance, Risks & Rohit Bhagat's 100-Day Transition Plan |
+| **Slide 10** | **Ipsita** + Prithvi | **Closing Board Ask & Thank You** (3 concrete Day-1 approvals) |
+| *Appendix* | **Ashraful** + All | Uncounted backup: P&L tables, Valuation math, Dark-store sensitivity, Journey friction audit, Source Index |
 
 ---
 
-## 4. Rehearsal & Final Quality Gate (Jan 1–4)
+## 4. Recommended Tools & How to Build It
+- **PowerPoint *(primary deck tool — strongly recommended over Canva for PDF + PPTX submission!)*:**
+  - Use **Slide Master** (*View → Slide Master*) to lock fonts, action-title bar, accent colors, slide numbers, and the source-citation footer once — saves hours later.
+  - Use **Align / Distribute** + **Smart Guides** so every chart, table, and callout box snaps to the same grid.
+  - Keep **ICC '27 export clean:** *File → Save As → PDF* and test on a second laptop so no fonts shift before mailing `iccsubmissions2027@bclub.org.in`.
+- **Canva / Figma *(optional, for custom icons & diagrams only)*:**
+  - Export clean transparent **SVG / PNG** icons (e.g., ecosystem flywheel icons for Slide 8, custom cover graphic for Slide 1) and drop them into PowerPoint.
+- **Coolors / Brand Check:** Pick 1 deep navy (`#0B1F3A`), clean white (`#FFFFFF`), muted slate gray (`#5F6B7A`) for body text, plus Flipkart blue (`#2874F0`) and yellow (`#FFE500`) **strictly as small accents**.
+
+---
+
+## 5. Rehearsal & Final Quality Gate (Jan 1–4)
 - **Jan 1–2:** Play the **hostile Board Member / Walmart CFO** during rehearsals. Hammer weak claims, convert missing proof into Appendix slides.
 - **Title-Only Read Test:** Read *only* the Action Titles of Slides 1–10 aloud — they must tell a complete, logical story in under 60 seconds.
 - **Jan 4:** Verify zero broken fonts/charts on a second laptop, export **PPTX + PDF**, and submit by **6:00 PM IST**.

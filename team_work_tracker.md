@@ -3,7 +3,7 @@
 **Project:** Flipkart — From Growth to Profit (Business Club, IIT Kharagpur — Round 1)  
 **Deadline:** **11:59 PM, Jan 4, 2027** (internal submit target: **6:00 PM IST, Jan 4**)  
 **Submit to:** `iccsubmissions2027@bclub.org.in` (both **PPTX + PDF**)  
-**Slide Limit:** **Max 10 content slides** (excluding Intro, **Mandatory Executive Summary**, Thank You, and Appendix)  
+**Slide Limit:** **10 slides TOTAL** (including Intro, **Mandatory Executive Summary**, main content, and Thank You) — **only Appendix is uncounted.**  
 **Tone Target:** *MBB-level thinking + IIT 3rd-year student-friendly plain English (no buzzword fluff, airtight math, 5-second scannable slides).*  
 **Internal Data Check-in:** **2:00 PM IST, Dec 28, 2026**
 
@@ -13,11 +13,11 @@
 
 | Member | Role / Ownership | Primary Slides | Check-in Status | Last Updated |
 |---|---|---|---|---|
-| **You (Team Lead)** | Q2 Lead (Seller Economics & Fee Architecture) + Exec Summary + Final Integration | Exec Sum, Slides 5, 6, 7, 10 | Pending (Dec 28) | Dec 27, 2026 |
-| **Shagnik** | Q1 Lead (Financial & Portfolio Strategy) | Slides 1, 2, 3, 4 | Pending (Dec 28) | Dec 27, 2026 |
-| **Srijit** | Q3 Lead (Customer Retention & Tech) | Slides 8, 9 | Pending (Dec 28) | Dec 27, 2026 |
-| **Asraful** | Cross-Cutting Numbers / Modeling Engine | All quant models + Appendix | Pending (Dec 28) | Dec 27, 2026 |
-| **Ipshita** | Cross-Cutting Narrative / Deck Engine | Template, Intro, Exec Sum polish, Slide flow | Pending (Dec 28) | Dec 27, 2026 |
+| **Prithvi (Team Lead)** | Q2 Lead (Seller Economics & Fee Architecture) + Exec Summary + Final Integration | Slides 2, 6, 7, 9 (+10 ask) | Pending (Dec 28) | Dec 27, 2026 |
+| **Shagnik** | Q1 Lead (Financial & Portfolio Strategy) | Slides 3, 4, 5 (+Appendix) | Pending (Dec 28) | Dec 27, 2026 |
+| **Srijit** | Q3 Lead (Customer Retention & Tech) | Slide 8 (+Appendix) | Pending (Dec 28) | Dec 27, 2026 |
+| **Ashraful** | Cross-Cutting Numbers / Modeling Engine | Models → Slides 4, 5, 7 + Appendix | Pending (Dec 28) | Dec 27, 2026 |
+| **Ipsita** | Cross-Cutting Narrative / Deck Engine | Slides 1, 10, template & flow | Pending (Dec 28) | Dec 27, 2026 |
 
 ---
 

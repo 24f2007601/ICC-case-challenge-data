@@ -28,7 +28,7 @@
 
 ## 2. The 3 Must-Build Models (Due Dec 28–29)
 
-### Model 1 — FY26 → FY27 EBITDA Bridge (`−₹5,891 cr → ≥₹0 cr`) *(for Slide 4 — Shagnik)*
+### Model 1 — FY26 → FY27 EBITDA Bridge (`−₹5,891 cr → ≥₹0 cr`) *(for Slide 5 — Shagnik)*
 - **Columns:** `Lever | Current Base | Key Assumption | FY27 ₹ Cr Impact | Confidence (H/M/L) | Owner`
 - **Core levers to quantify:** Ads growth (`₹9,597 cr` base, +31% trend, high incremental margin), Discount & marketing cuts (Cleartrip/Myntra/super.money), Portfolio exits/ring-fencing, Ekart 3PL margin expansion, Dark-store pruning in Minutes, GST/logistics margin management.
 - **Required toggle:** *Conservative / Base / Aggressive* — **plus** clearly separate **Q4 FY27 run-rate breakeven** vs. **FY28 full-year sustainable breakeven**.
@@ -41,7 +41,7 @@
 - **Must include:** Commission, Fixed fee, Collection fee (`~2%` prepaid / `2–3%` COD), Shipping/Fulfilment, Ads, Credit/VAS, **Nov 1, 2026 `5%` no-ITC GST** cost on unregistered delivery, Reverse logistics/returns estimate.
 - **Outputs:** *Flipkart Contribution Margin per Order (`₹`, `%`)* **AND** *Median Seller Net Earnings per Order (`₹`, `%`)*.
 
-### Model 3 — Portfolio Scorecard & Dark-Store Break-Even Sensitivity *(for Slides 2 & 3 — Shagnik)*
+### Model 3 — Portfolio Scorecard & Dark-Store Break-Even Sensitivity *(for Slide 4 + Appendix — Shagnik)*
 - **Portfolio Matrix:** Weighted 1–5 scoring for all 6 businesses (*Standalone Margin, Flywheel Fit, Capital Intensity, Parent Dependence, Exit Value*).
 - **Minutes Dark-Store Sensitivity:** Test `600 / 800 / 1,100 / 1,300` orders/day across **Metro** (`1,300/day` BEP, `34%` monthly adoption) vs. **Tier 2** (`800/day` BEP, `~40%` lower fixed costs, `6%` monthly adoption) and AOV assumptions.
 
@@ -51,7 +51,18 @@
 
 ---
 
-## 3. Update Log / Draft Notes *(Update after Dec 28 Check-in)*
+## 3. Recommended Tools & How to Build It
+- **Excel / Google Sheets *(primary modeling engine — easiest for team review & judge audit)*:**
+  - Use **separate tabs**: `00_Assumptions` (all inputs in blue font), `01_FY26_Baseline` (Consolidated vs. Standalone reconciliation), `02_EBITDA_Bridge`, `03_Unit_Economics`, `04_Portfolio_&_QC`, `05_Valuation_Appendix`.
+  - Key features to use: **Data Validation dropdown** (`Conservative / Base / Aggressive` scenario switch using `INDEX/MATCH` or `CHOOSE`), **Data Table** (*Data → What-If Analysis*) for Minutes `Orders/Day × AOV` sensitivity, **Conditional Formatting** (red/green heatmap), and **Waterfall Chart** for Slide 5 & Slide 7.
+- **Python *(optional, for fast automation, stress-testing & publication-grade charts)*:**
+  - Libraries: `pandas` (clean FY25/FY26 tables & ratios), `numpy` (sensitivity grids), `matplotlib` / `seaborn` (300-DPI waterfalls & heatmaps), `openpyxl` (auto-export sheets/formulas directly to `.xlsx`).
+  - *How:* Keep all assumptions in a single Python config dict/CSV so changing one number (e.g., GST `5%` or ad growth `%`) regenerates every table and chart automatically with zero copy-paste errors.
+- **Consistency Check:** Run a simple check row (`=SUM(...) − Reported Total = 0`) at the bottom of every reconciliation table so no rounding/mixing error ever slips into a slide.
+
+---
+
+## 4. Update Log / Draft Notes *(Update after Dec 28 Check-in)*
 - **Model file path / link:** *TBD*
 - **Key reconciled totals (FY26 baseline):** *TBD*
 - **Assumptions requiring team sign-off:** *TBD*
