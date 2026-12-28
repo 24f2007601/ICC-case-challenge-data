@@ -7,7 +7,7 @@
 **Tone Target:** *MBB-level thinking + IIT 3rd-year student-friendly plain English (no buzzword fluff, airtight math, 5-second scannable slides).*  
 **Internal Data Check-in:** **2:00 PM IST, Dec 28, 2026**
 
----
+--- 
 
 ## Quick Status Dashboard
 
