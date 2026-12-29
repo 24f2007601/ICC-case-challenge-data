@@ -1,76 +1,75 @@
-# ICC '27 — Master Build Guide & Design System
+# ICC '27 — Master Build Guide & Design System (Option 08: White Minimal Luxury)
 
-**Created:** Dec 28, 2026  
+**Updated:** Dec 29, 2026 — synced to [iic design system new.jpeg](file:///d:/Projects/ICC%20case%20challenge%20data/iic%20design%20system%20new.jpeg)  
 **Deadline:** **11:59 PM, Jan 4, 2027** (internal submit target: **6:00 PM IST, Jan 4**)  
 **Submit to:** `iccsubmissions2027@bclub.org.in` (**both `.pptx` AND `.pdf`**)  
 **Deck Cap:** **10 Slides TOTAL** (Slides 1–10) + uncounted **Appendix**
 
 ---
 
-## 1. Locked Tool Stack (Simple, Zero-Friction, Fast)
+## 1. Locked Tool Stack
 
 | Job | **One Locked Tool** | Why This Tool |
 |---|---|---|
-| **Presentation Deck** | **Google Slides** *(note: not Google Sheets — Google Slides is the presentation app!)* | Real-time team collaboration, clean browser editing, zero broken PowerPoint version conflicts, and 1-click export to **both PPTX & PDF** (`File → Download`). |
-| **Modeling & All Charts** | **Python** (`pandas`, `numpy`, `matplotlib`, `seaborn`) | One config block recalculates all 3 models with zero copy-paste errors and outputs **300-DPI, boardroom-clean PNG charts** matching our exact color palette. |
-| **Optional Backup Table Check** | **Google Sheets** *(only if teammates want live dropdowns)* | Optional — export model CSVs from Python and paste in if anyone wants to play with assumptions live during Q&A prep. |
+| **Presentation Deck** | **Google Slides** | Native access to **`Playfair Display`** & **`Inter`**, real-time team editing, and 1-click export to **both PPTX & PDF** (`File → Download`). |
+| **Modeling & All Charts** | **Python** (`pandas`, `numpy`, `matplotlib`, `seaborn`) | One config block recalculates all 3 models with zero copy-paste errors and outputs **300-DPI PNG charts** matched exactly to Option 08 colors. |
+| **Optional Backup Check** | **Google Sheets** | Optional — export model CSVs from Python if anyone wants live sliders during Q&A prep. |
 
 ---
 
-## 2. How to Set Up Google Slides in 10 Minutes (Exact Settings)
+## 2. Option 08 — White Minimal Luxury Design System
 
-1. Open Google Slides → **Blank Presentation** → rename to `ICC27_Flipkart_TeamName_Round1`.
-2. **Slide Size:** `File → Page setup → Widescreen 16:9` (10 × 5.625 in).
-3. **Theme Builder (`Slide → Edit theme`):**
-   - **Background:** Solid White `#FFFFFF` (for Slides 2–9 & Appendix); Deep Navy `#0B1F3A` (for Slide 1 Cover & Slide 10 Closing Ask/Thank You).
-   - **Font Family:** **Arial** or **Calibri** *(use a universal font — never custom fonts that shift when exported to PDF/PPTX!)*.
-   - **Exact Palette (copy-paste hex codes):**
-     - **Deep Navy (Headers / Primary Bars):** `#0B1F3A`
-     - **Flipkart Blue (Accent / Proposed / Highlights):** `#2874F0`
-     - **Flipkart Yellow (Tiny Highlight Only — Badges / Lines):** `#FFC220`
-     - **Positive Green (Gains / Breakeven):** `#1B8A5A`
-     - **Negative Red (Losses / Risks):** `#C93B3B`
-     - **Slate Gray (Body Text):** `#334155`
-     - **Card / Box Fill (Light Gray):** `#F4F6F9`
-     - **Border / Divider Line:** `#CBD5E1`
-4. **Master Typography & Grid:**
-   - **Section Kicker (top-left):** `8pt Bold UPPERCASE`, Flipkart Blue `#2874F0` (e.g., `Q1 · PORTFOLIO & CAPITAL STRATEGY`)
-   - **Action Title (top):** `17–19pt Bold`, Deep Navy `#0B1F3A`, max **2 lines**, **complete sentence** (*"So what?"*, never a label!)
-   - **Thin Accent Divider:** 1pt horizontal rule (`#FFC220` short bar + `#CBD5E1` rest of width) right below the title.
-   - **Body Text / Bullets:** `9–10pt Regular`, `#334155` (**bold the key number/phrase** at the start of each bullet).
-   - **KPI Hero Numbers:** `24–30pt Bold`, `#0B1F3A` (or `#1B8A5A` / `#C93B3B`).
-   - **Mandatory Footer (bottom):** `7pt`, `#64748B` — Left: `Source: ... | Entity Scope: Consolidated / Standalone` · Right: Slide number (`3 / 10`).
-5. **The 5-Second Margin Rule:** Keep **0.4 in margin** on all sides and at least **20% empty white space** on every slide. If a slide feels crowded, cut words — **never** shrink fonts below `8.5pt`.
+### A. Exact Color Palette (from Design System Board)
+| Role | Name | Hex Code | Where to Use |
+|---|---|---|---|
+| **Primary Canvas** | **Pure White** | **`#FFFFFF`** | Background for **all slides** (including Cover & Thank You!) |
+| **Primary Brand / Dark** | **Luxury Blue** | **`#0B2A6B`** | Headlines, primary chart bars, key dark nodes (`04`), strong callouts |
+| **Highlight 1** | **Solar Yellow** | **`#FFCB00`** | Accent bars, node `02`, small edge ribbons, ads/highlight series |
+| **Highlight 2** | **Accent Orange** | **`#FF6A00`** | Strategic accent, node `03`, growth/target bars, key callout squares |
+| **Surface / Cards** | **Soft Grey** | **`#F2F3F5`** | Card backgrounds, subtle table headers, callout boxes, KPI strips |
+| *Chart Accent Blue* | *Royal Blue* | *`#2563EB`* | Secondary chart blue (node `01`, Flipkart brand ribbon / series) |
+| *Body Text* | *Charcoal Slate* | *`#1E293B`* | Readable body copy, bullets, table text |
+| *Muted / Captions* | *Cool Slate* | *`#64748B`* | Section kickers, source footnotes, subtle axis labels |
+| *Semantic Positive* | *Emerald* | *`#1B8A5A`* | Only for EBITDA Bridge positive gains / breakeven |
+| *Semantic Negative* | *Crimson* | *`#C93B3B`* | Only for losses, negative cash burn, risk flags |
+
+### B. Exact Typography (Both Free in Google Slides!)
+Go to **Font dropdown → `More fonts`** in Google Slides and add both **`Playfair Display`** and **`Inter`**.
+
+| Element | Font | Weight | 16:9 Google Slides Size | Color |
+|---|---|---|---:|---|
+| **Cover Title (Slide 1)** | `Playfair Display` | Bold / SemiBold | **42–48 pt** | `#0B2A6B` |
+| **Slide Action Title** | `Playfair Display` | Bold | **18–21 pt** *(max 2 lines)* | `#0B2A6B` |
+| **Hero KPI Number** | `Playfair Display` *(or `Inter`)* | Bold | **26–32 pt** | `#0B2A6B` / `#1B8A5A` / `#FF6A00` |
+| **Section Kicker (top-left)** | `Inter` | Bold `UPPERCASE` | **7.5–8 pt** | `#64748B` (+ tiny `#FF6A00` square) |
+| **Subhead / Card Title** | `Inter` | SemiBold / Bold | **10.5–11.5 pt** | `#0B2A6B` |
+| **Body / Bullets** | `Inter` | Regular *(bold lead)* | **9–10 pt** | `#1E293B` |
+| **Table / Chart Labels** | `Inter` | Regular / Medium | **8–9 pt** | `#334155` |
+| **Footer / Source / Caption** | `Inter` | Regular | **6.5–7.5 pt** | `#64748B` |
+
+*(Poster-to-slide note: the design board shows 4K scale `H1 72 / H2 40 / Body 14 / Caption 10`; the sizes above keep the exact same visual hierarchy on a 10 × 5.625 in 16:9 slide.)*
+
+### C. Signature Editorial Motifs (Use Lightly & Consistently!)
+- **12-Column Grid:** `0.35 in` outer margin (~24px feel), crisp alignment, **20–30% empty white space**.
+- **Color Micro-Squares & Edge Ribbons:** On Slide 1 (Cover) and Slide 10 (Closing Ask / Thank You), use subtle **Royal Blue / Solar Yellow / Accent Orange** angled corner shapes or thin bottom edge strip (`0.08 in` thick). Keep **content slides (2–9)** clean white!
+- **Numbered Step Pills (`01` → `02` → `03` → `04`):** Use circular color-coded nodes — `01` Royal Blue `#2563EB`, `02` Solar Yellow `#FFCB00`, `03` Accent Orange `#FF6A00`, `04` Luxury Blue `#0B2A6B` — for flows (Slide 8 Loyalty Journey, Slide 9 100-Day Plan).
+- **Outline Iconography:** Thin single-stroke icons inside circular `#F2F3F5` / `#E2E8F0` borders (shopping bag, bar chart, globe, shield, heart, delivery truck).
+- **Minimal Hairline Footer:** Thin `#E2E8F0` rule at the bottom → Left: `Source: ... | Scope: Consolidated / Standalone` · Right: **`03`** (slide number in `#0B2A6B` bold).
 
 ---
 
-## 3. How to Generate All Charts Using Python
-
-Run [02_generate_models_and_charts.py](file:///d:/Projects/ICC%20case%20challenge%20data/deck_build_pack/02_generate_models_and_charts.py) on any laptop with Python installed (or paste it into **Google Colab** if local Python isn't configured!):
-
-```bash
-pip install pandas numpy matplotlib seaborn
-python 02_generate_models_and_charts.py
-```
-
-- It prints **all 3 reconciled model tables** to your terminal (with `Check = 0` verification!).
-- It saves **7 crisp 300-DPI PNG charts** into `deck_build_pack/generated_charts/`:
-  1. `slide03_consolidation_illusion.png` → Drop into **Slide 3**
-  2. `slide04_portfolio_2x2.png` → Drop into **Slide 4**
-  3. `slide05_ebitda_bridge.png` → Drop into **Slide 5**
-  4. `slide06_revenue_mix.png` → Drop into **Slide 6**
-  5. `slide07_unit_economics.png` → Drop into **Slide 7**
-  6. `slide08_retention_appsflyer.png` → Drop into **Slide 8**
-  7. `appendix_minutes_heatmap.png` → Drop into **Appendix**
-- **Tip:** If you don't want to install Python locally, just open **Google Colab** (`colab.research.google.com`), paste `02_generate_models_and_charts.py` into one cell, hit **Run**, and download the generated PNGs!
+## 3. Google Slides Theme Setup (10 Minutes)
+1. **Slide Size:** `File → Page setup → Widescreen 16:9` (10 × 5.625 in).
+2. **Add Fonts:** Font menu → `More fonts` → check **`Playfair Display`** and **`Inter`**.
+3. **Edit Theme (`Slide → Edit theme`):**
+   - Set slide background to **`#FFFFFF` (Pure White)** across master layouts.
+   - Lock the **Section Kicker**, **Playfair Display Action Title**, **hairline footer rule**, and tiny **3-color micro-bar** (`#2563EB` · `#FFCB00` · `#FF6A00`) at the bottom edge of Cover & Closer.
+4. **Drop In Python Charts:** Run `02_generate_models_and_charts.py` (locally or in **Google Colab**) and insert the 7 generated 300-DPI PNGs into **Slides 3–8 & Appendix**.
 
 ---
 
 ## 4. Export & Submission Checklist (Jan 4, 2027)
-
-- [ ] Read **only** the Action Titles of Slides 1–10 aloud — must tell a complete story in <60 seconds.
-- [ ] Verify every number matches across **Slide 2 (Exec Summary)**, **Slide 5 (EBITDA Bridge)**, and **Slide 7 (Unit Economics)**.
-- [ ] Confirm every chart has **units (`₹ Cr` / `%`), time period (`FY25`/`FY26`), entity tag (`Consolidated` vs. `Standalone`), and source footnote**.
-- [ ] Export `File → Download → Microsoft PowerPoint (.pptx)` **AND** `File → Download → PDF Document (.pdf)`.
-- [ ] Open **both** files on a second laptop to check zero clipped text or shifted boxes.
-- [ ] Email both attachments to **`iccsubmissions2027@bclub.org.in`** by **6:00 PM IST, Jan 4, 2027** (6-hour safety buffer!).
+- [ ] **Font Check:** Confirm `Playfair Display` and `Inter` render cleanly after exporting **both `.pptx` AND `.pdf`** on a second laptop. *(Google Slides embeds fonts cleanly in PDF; if a PPTX viewer lacks Playfair Display, Google's PDF copy preserves the exact look!)*
+- [ ] **Title-Only Read Test:** Read *only* the Playfair Action Titles of Slides 1–10 aloud (<60 seconds, complete story).
+- [ ] **Numbers & Scope Check:** Verify *Consolidated* vs. *Standalone* tags on every chart and match Slide 2 (Exec Sum) with Slides 5 & 7.
+- [ ] Email both attachments to **`iccsubmissions2027@bclub.org.in`** by **6:00 PM IST, Jan 4, 2027**.

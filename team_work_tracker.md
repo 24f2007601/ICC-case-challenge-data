@@ -245,4 +245,5 @@
 | **Jan 4 (6 PM)** | Final export (PPTX + PDF) and submit to `iccsubmissions2027@bclub.org.in` | You | Upcoming |
 
 ### Revision History
+- **Dec 29, 2026:** Synced entire deck design system across `00_master_build_guide.md`, `01_complete_10_slide_blueprint.md`, `02_generate_models_and_charts.py`, and `Ipsita.md` to **Option 08: White Minimal Luxury** (`iic design system new.jpeg` — `#FFFFFF`, `#0B2A6B`, `#FFCB00`, `#FF6A00`, `#F2F3F5`, `Playfair Display` + `Inter`).
 - **Dec 27, 2026:** Created living tracker with tailored briefs for all 5 teammates, mapped to exact PDF pages, `article_data_source.md` `[01]`–`[28]`, `financial_data.md` `[01]`–`[25]`, and `charts/`.

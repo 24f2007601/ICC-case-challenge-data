@@ -17,16 +17,18 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # ---------------------------------------------------------------------------
-# 0. DESIGN SYSTEM (Matches 00_master_build_guide.md)
+# 0. DESIGN SYSTEM (Matches Option 08 — White Minimal Luxury)
 # ---------------------------------------------------------------------------
-NAVY = "#0B1F3A"
-BLUE = "#2874F0"
-YELLOW = "#FFC220"
-GREEN = "#1B8A5A"
-RED = "#C93B3B"
-SLATE = "#334155"
-LIGHT_GRAY = "#F4F6F9"
-GRID = "#CBD5E1"
+NAVY = "#0B2A6B"       # Luxury Blue (Primary Brand / Headers)
+BLUE = "#2563EB"       # Royal Blue (Chart accent / Flipkart ribbon)
+YELLOW = "#FFCB00"     # Solar Yellow (Highlight 1)
+ORANGE = "#FF6A00"     # Accent Orange (Highlight 2)
+GREEN = "#1B8A5A"      # Semantic Positive (Bridge gains / breakeven)
+RED = "#C93B3B"        # Semantic Negative (Losses / risks)
+SLATE = "#1E293B"      # Body Text
+MUTED = "#64748B"      # Captions / Footnotes
+LIGHT_GRAY = "#F2F3F5" # Soft Grey (Cards / Surfaces)
+GRID = "#E2E8F0"       # Hairline Gridlines
 
 OUT_DIR = "generated_charts"
 os.makedirs(OUT_DIR, exist_ok=True)
@@ -98,12 +100,12 @@ def make_slide03_chart():
 # ---------------------------------------------------------------------------
 def make_slide04_portfolio():
     data = [
-        ("Core Marketplace\n(PROTECT & PIVOT)", 2.0, 5.0, 16295, BLUE),
-        ("Ekart\n(SCALE 3PL)", 4.2, 4.5, 13194, GREEN),
+        ("Core Marketplace\n(PROTECT & PIVOT)", 2.0, 5.0, 16295, NAVY),
+        ("Ekart\n(SCALE 3PL)", 4.2, 4.5, 13194, BLUE),
         ("Myntra\n(FIX & TIGHTEN)", 2.8, 4.0, 5243, YELLOW),
-        ("Flipkart Minutes\n(PRUNE & INTEGRATE)", 1.5, 4.2, 3500, RED),  # est. size proxy
+        ("Flipkart Minutes\n(PRUNE & INTEGRATE)", 1.5, 4.2, 3500, ORANGE),  # est. size proxy
         ("super.money\n(PAYMENTS ONLY)", 1.5, 3.5, 292, RED),
-        ("Cleartrip\n(PARTNER / EXIT)", 1.0, 1.2, 198, "#64748B"),
+        ("Cleartrip\n(PARTNER / EXIT)", 1.0, 1.2, 198, MUTED),
     ]
     df = pd.DataFrame(data, columns=["Business", "Standalone_Econ", "Flywheel_Fit", "Revenue_Cr", "Color"])
     print("\n=== MODEL 3A: PORTFOLIO SCORECARD ===")

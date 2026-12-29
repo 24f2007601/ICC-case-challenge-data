@@ -17,13 +17,14 @@
 
 ---
 
-## 2. Master Template Specs (Set Up by Dec 28)
-- **Color Palette:** Clean white background, deep navy headers/text, Flipkart yellow & blue **only as accents** (never loud neon backgrounds).
-- **Typography:** Single clean sans-serif family across all slides & charts (e.g., Inter / Segoe UI / Calibri).
-  - **Action Titles:** 18–20pt bold, complete-sentence takeaway (*"So what?"*, never labels like *"Financials"*).
-  - **Body / Chart Labels:** Minimum **9–10pt** so judges reading PDF don't squint.
-- **Mandatory Footer on Every Slide:** Slide number + Entity scope tag (*Consolidated* vs. *Standalone*) + exact Source citation.
-- **5-Second Rule:** Lots of whitespace, bold callout numbers, max 3–4 short bullets per column.
+## 2. Master Template Specs — Option 08: White Minimal Luxury *(Set Up in Google Slides)*
+- **Source Reference:** [iic design system new.jpeg](file:///d:/Projects/ICC%20case%20challenge%20data/iic%20design%20system%20new.jpeg) (full details in [00_master_build_guide.md](file:///d:/Projects/ICC%20case%20challenge%20data/deck_build_pack/00_master_build_guide.md)).
+- **Color Palette:** Pure White canvas `#FFFFFF` (even Cover & Closer!), Luxury Blue `#0B2A6B`, Royal Blue `#2563EB`, Solar Yellow `#FFCB00`, Accent Orange `#FF6A00`, Soft Grey `#F2F3F5`, Charcoal text `#1E293B`, Muted `#64748B`, Semantic Green `#1B8A5A` / Red `#C93B3B`.
+- **Typography (Add via Google Slides `More fonts`):**
+  - **Headlines / Action Titles / Cover:** **`Playfair Display`** Bold (`42–48pt` cover · `18–21pt` action titles, max 2 lines)
+  - **Body / Tables / Labels / Captions:** **`Inter`** (`9–10pt` body · `8–9pt` tables/charts · `6.5–7.5pt` footer)
+- **Visual Motifs:** Subtle angled blue/yellow/orange ribbons on Cover (Slide 1) & Closer (Slide 10); clean **12-column grid** (`0.35 in` margin, 20–30% white space); **numbered circular pills (`01` Blue · `02` Yellow · `03` Orange · `04` Luxury Blue)**; thin-stroke outline icons inside `#F2F3F5` circles.
+- **Mandatory Footer on Every Slide:** Hairline `#E2E8F0` rule → Left: `Source + Entity Scope (Consolidated / Standalone)` · Right: bold slide number (`03`).
 
 ---
 
@@ -45,13 +46,12 @@
 ---
 
 ## 4. Recommended Tools & How to Build It
-- **PowerPoint *(primary deck tool — strongly recommended over Canva for PDF + PPTX submission!)*:**
-  - Use **Slide Master** (*View → Slide Master*) to lock fonts, action-title bar, accent colors, slide numbers, and the source-citation footer once — saves hours later.
-  - Use **Align / Distribute** + **Smart Guides** so every chart, table, and callout box snaps to the same grid.
-  - Keep **ICC '27 export clean:** *File → Save As → PDF* and test on a second laptop so no fonts shift before mailing `iccsubmissions2027@bclub.org.in`.
-- **Canva / Figma *(optional, for custom icons & diagrams only)*:**
-  - Export clean transparent **SVG / PNG** icons (e.g., ecosystem flywheel icons for Slide 8, custom cover graphic for Slide 1) and drop them into PowerPoint.
-- **Coolors / Brand Check:** Pick 1 deep navy (`#0B1F3A`), clean white (`#FFFFFF`), muted slate gray (`#5F6B7A`) for body text, plus Flipkart blue (`#2874F0`) and yellow (`#FFE500`) **strictly as small accents**.
+- **Google Slides *(primary locked deck tool — native `Playfair Display` + `Inter` + easy PPTX/PDF export!)*:**
+  - Go to **Font dropdown → `More fonts`** and add **`Playfair Display`** and **`Inter`**.
+  - Use **Theme Builder** (`Slide → Edit theme`) to lock Pure White `#FFFFFF`, Option 08 colors, hairline footer rule, slide numbers, and subtle bottom micro-bar (`#2563EB` · `#FFCB00` · `#FF6A00`) once.
+  - Export cleanly on Jan 4: `File → Download → .pptx` **AND** `.pdf` — test on a second laptop before mailing `iccsubmissions2027@bclub.org.in`.
+- **Python (`02_generate_models_and_charts.py`) *(all data charts!)*:** Already updated to the exact Option 08 hex palette — run locally or in **Google Colab**, then drop the 300-DPI PNGs straight into Slides 3–8 & Appendix.
+- **Canva / Figma *(optional, thin-stroke outline icons only)*:** Export clean transparent SVG/PNG icons (bag, chart, globe, shield, heart, truck) for `#F2F3F5` circular badges.
 
 ---
 

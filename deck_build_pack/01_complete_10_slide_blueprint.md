@@ -1,6 +1,7 @@
 # ICC '27 — Complete 10-Slide Content & Wireframe Blueprint
 
 **Rule:** Strict **10 slides TOTAL** (Slides 1–10) + uncounted **Appendix**.  
+**Design System:** **Option 08 — White Minimal Luxury** ([iic design system new.jpeg](file:///d:/Projects/ICC%20case%20challenge%20data/iic%20design%20system%20new.jpeg)) · Canvas `#FFFFFF` · Luxury Blue `#0B2A6B` · Solar Yellow `#FFCB00` · Accent Orange `#FF6A00` · Soft Grey `#F2F3F5` · Headlines: **`Playfair Display`** · Body/Data: **`Inter`**.  
 **Voice:** *MBB boardroom rigor + IIT 3rd-year student-friendly plain English.*  
 **Usage:** Copy-paste the exact Titles, Bullets, Callouts, and Footnotes straight into **Google Slides**, and drop in the matching PNG chart from `generated_charts/`.
 
@@ -8,23 +9,25 @@
 
 ## SLIDE 1 — Cover / Title Slide *(Owner: Ipsita)*
 
-### Visual Layout (Dark Navy Background `#0B1F3A`)
+### Visual Layout (Pure White `#FFFFFF` — Option 08 Minimal Luxury Cover)
 ```text
 +-----------------------------------------------------------------------+
-|  [Yellow bar #FFC220 — 0.1" thick]                                    |
+|  [Tiny micro-squares: #FF6A00 #2563EB]                               /|
+|                                                                     / |
+|  INDIAN CASE CHALLENGE 2027  ·  ROUND 1                       [Blue/  |
+|                                                               Yellow/ |
+|  Flipkart: From Growth                                        Orange  |
+|  to Self-Funded Profit.      <-- Playfair Display 44pt #0B2A6B angled |
+|                                                                edge   |
+|  A turnaround strategy to hit EBITDA breakeven, redesign       shape] |
+|  seller economics, and unify retention ahead of a 2028 IPO.           |
 |                                                                       |
-|  INDIAN CASE CHALLENGE 2027  ·  ROUND 1                               |
-|                                                                       |
-|  Flipkart: From Growth                                                |
-|  to Self-Funded Profit                                                |
-|                                                                       |
-|  A turnaround strategy to hit EBITDA breakeven, redesign              |
-|  seller economics, and unify customer retention ahead of a 2028 IPO   |
-|                                                                       |
+|  +---------------------------+                                        |
+|  | FY 2026–27 | BOARD BRIEF  |   [Soft Grey floating tag #F2F3F5:     |
+|  +---------------------------+    "Profit. Trust. Scale."  • • • ]    |
 |  -------------------------------------------------------------------  |
-|  Prepared for: Board of Directors, Flipkart Group (Dec 2026)          |
-|  Team: [Team Name]  |  Prithibe · Shagnik · Srijit · Ashraful · Ipsita|
-+-----------------------------------------------------------------------+
+|  Team: Prithibe · Shagnik · Srijit · Ashraful · Ipsita          [01]  |
++===============[Thin strip: #FFCB00 | #2563EB | #FF6A00]===============+
 ```
 
 ### Exact Text to Enter
@@ -32,7 +35,7 @@
 - **Main Title:** `Flipkart: From Growth to Self-Funded Profit`
 - **Subtitle:** `An integrated plan to hit EBITDA breakeven, rebuild seller economics, and turn retention into our cheapest growth engine ahead of a 2028 IPO`
 - **Bottom Metadata:** `Board Strategy Brief · December 2026  |  Team: Prithibe, Shagnik, Srijit, Ashraful & Ipsita`
-- **Design Note:** Keep **clean and minimal** — no cluttered clipart, no stock photos. Optional tiny yellow/blue accent line on the left.
+- **Design Note:** Use **Pure White `#FFFFFF`** (not dark navy!) with `Playfair Display Bold` headline in `#0B2A6B`, `Inter` body text in `#1E293B`, clean angled edge ribbons (`#2563EB`, `#FFCB00`, `#FF6A00`), and the floating Soft Grey card (`#F2F3F5`). Zero cluttered stock clipart.
 
 ---
 
@@ -45,7 +48,7 @@
 | One integrated plan closes the ₹5,891 cr EBITDA gap, fixes core       |
 | seller trust, and prepares Flipkart for a 2028 IPO without new equity |
 +-----------------------------------------------------------------------+
-| [GOVERNING THESIS BANNER — Light Navy #0B1F3A tint / white text]      |
+| [GOVERNING THESIS BANNER — Luxury Blue #0B2A6B / White Inter text]      |
 | Flipkart doesn't have a growth problem — it has a capital-efficiency  |
 | & monetisation-mix problem. Three synchronized moves unlock FY27/28   |
 | breakeven while defending our 50–60% GMV leadership.                  |
@@ -62,7 +65,7 @@
 | |   debt & interest   | |   contribution lift | |   bets            | |
 | +---------------------+ +---------------------+ +-------------------+ |
 +-----------------------------------------------------------------------+
-| [HEADLINE KPI STRIP — 4 Big Cards, Light Gray #F4F6F9]                |
+| [HEADLINE KPI STRIP — 4 Big Cards, Soft Grey #F2F3F5]                 |
 | FY26 Rev: ₹1.46L Cr | Adj. EBITDA: -₹5,891 -> +₹109 Cr* | Debt Cut:   |
 | (+18% YoY)          | (run-rate breakeven target)        | ₹3,500+ Cr |
 | Day-30 Retention: Stop -41% slide | Target IPO: Credible 2028 listing |
@@ -348,7 +351,7 @@
 | A clear 100-day plan for Rohit Bhagat de-risks the ₹37,600 cr ESOP    |
 | overhang and legal disputes to unlock a ₹2.8–3.6L cr IPO by 2028      |
 +-----------------------------------------------------------------------+
-| [30-60-90 DAY TIMELINE — 3 Horizontal Chevron / Rounded Boxes]        |
+| [30-60-90 DAY TIMELINE — Circular Pills: 01 Blue · 02 Yellow · 03 Org]|
 | +---------------------+ +---------------------+ +-------------------+ |
 | | DAYS 1–30 (Stabil.) | | DAYS 31–60 (Pivot)  | | DAYS 61–90 (Scale)| |
 | | • Lock consolidated | | • Roll out 3-Tribe  | | • Review Minutes  | |
@@ -376,29 +379,30 @@
 
 ## SLIDE 10 — Closing Board Ask & Thank You *(Owner: Ipsita + Prithibe)*
 
-### Visual Layout (Dark Navy Background `#0B1F3A`)
+### Visual Layout (Pure White `#FFFFFF` — Option 08 Editorial Closer)
 ```text
 +-----------------------------------------------------------------------+
-|  [Yellow accent bar #FFC220]                                          |
-|                                                                       |
+|  [Tiny micro-squares: #FF6A00 #2563EB]        [Giant faint "10" in    |
+|                                                #F2F3F5 watermark]     |
 |  DAY-1 DECISIONS REQUESTED FROM THE BOARD                             |
+|  Let's Build Flipkart's Next Chapter.  <-- Playfair Display #0B2A6B   |
 |                                                                       |
-|  1. APPROVE PORTFOLIO RING-FENCING                                    |
-|     Freeze Cleartrip loans, cap super.money marketing, pause Tier-2   |
-|     Minutes expansion, and monetise ₹3,500+ cr of non-core stakes.    |
+|  (01) PORTFOLIO RING-FENCING  [Blue #2563EB pill]                     |
+|       Freeze Cleartrip loans, cap super.money marketing, pause Tier-2 |
+|       Minutes expansion, and monetise ₹3,500+ cr of non-core stakes.  |
 |                                                                       |
-|  2. APPROVE 3-TRIBE SELLER & GST RESET                                |
-|     Complete the pivot to ads/logistics/services, reform Aug '26      |
-|     penalties, transfer NBFC licence to PhonePe, and use GST-reg 3PL. |
+|  (02) 3-TRIBE SELLER & GST RESET  [Yellow #FFCB00 pill]               |
+|       Complete the pivot to ads/logistics/services, reform Aug '26    |
+|       penalties, transfer NBFC licence to PhonePe, use GST-reg 3PL.   |
 |                                                                       |
-|  3. APPROVE RETENTION-FIRST TECH & ESOP ROADMAP                       |
-|     Prioritise Phase 1 returns/One-ID fixes + Flipkart Black before   |
-|     new AI spend; open staggered ESOP liquidity for departing talent. |
+|  (03) RETENTION-FIRST TECH & ESOP ROADMAP  [Orange #FF6A00 pill]      |
+|       Prioritise Phase 1 returns/One-ID fixes + Flipkart Black before |
+|       new AI spend; open staggered ESOP liquidity for departing staff.|
 |                                                                       |
 |  -------------------------------------------------------------------  |
-|  Thank You. We welcome your questions.                                |
+|  Thank You. We welcome your questions.      [Royal Blue | Orange 10]  |
 |  Team: Prithibe · Shagnik · Srijit · Ashraful · Ipsita  |  ICC '27    |
-+-----------------------------------------------------------------------+
++=======================================================================+
 ```
 
 ---
