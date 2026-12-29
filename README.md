@@ -6,7 +6,7 @@ This folder contains the build guide, 10-slide blueprint, Nano Banana mockups, a
 
 ## Quick Start (Using a Virtual Environment)
 
-Open a terminal inside `deck_build_pack/` and follow the steps below.
+Open a terminal inside the main project folder (`ICC case challenge data/`) and follow the steps below.
 
 ### 1. Create a virtual environment (`venv`)
 ```powershell
@@ -37,7 +37,7 @@ pip install -r requirements.txt
 
 ### 4. Run the script
 ```powershell
-python 02_generate_models_and_charts.py
+python deck_build_pack/02_generate_models_and_charts.py
 ```
 
 ---
