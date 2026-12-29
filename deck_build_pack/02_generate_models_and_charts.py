@@ -122,17 +122,19 @@ def make_slide04_portfolio():
         size = max(280, r["Revenue_Cr"] * 0.14)
         ax.scatter(r["Standalone_Econ"], r["Flywheel_Fit"], s=size, color=r["Color"],
                    edgecolors=NAVY, linewidth=1.2, alpha=0.88, zorder=4)
-        dx, dy = 0.0, 0.28
+        dx, dy = 0.0, 0.34
         if "super.money" in r["Business"]:
-            dx, dy = 0.15, -0.35
+            dx, dy = 0.18, -0.36
         if "Minutes" in r["Business"]:
-            dx, dy = -0.05, -0.40
+            dx, dy = -0.05, -0.44
         ax.text(r["Standalone_Econ"] + dx, r["Flywheel_Fit"] + dy, r["Business"],
-                ha="center", va="center", fontsize=8, fontweight="bold", color=NAVY, zorder=5)
+                ha="center", va="center", fontsize=8, fontweight="bold", color=NAVY,
+                bbox=dict(boxstyle="round,pad=0.22", facecolor="white", edgecolor="none", alpha=0.85),
+                zorder=6)
 
-    ax.text(0.65, 5.42, "FIX / RESTRUCTURE\n(High fit, weak profit)", fontsize=7.5, color=SLATE, fontweight="bold")
-    ax.text(3.95, 5.42, "SCALE & PROTECT\n(High fit, strong econ)", fontsize=7.5, color=GREEN, fontweight="bold", ha="center")
-    ax.text(0.65, 0.65, "PARTNER / EXIT\n(Low fit, cash drain)", fontsize=7.5, color=RED, fontweight="bold")
+    ax.text(0.65, 5.45, "FIX / RESTRUCTURE\n(High fit, weak profit)", fontsize=7.5, color=SLATE, fontweight="bold", va="top")
+    ax.text(4.05, 5.45, "SCALE & PROTECT\n(High fit, strong econ)", fontsize=7.5, color=BLUE, fontweight="bold", ha="center", va="top")
+    ax.text(0.65, 0.62, "PARTNER / EXIT\n(Low fit, cash drain)", fontsize=7.5, color=RED, fontweight="bold", va="bottom")
 
     ax.set_xlim(0.5, 5.2)
     ax.set_ylim(0.5, 5.7)
@@ -212,8 +214,8 @@ def make_slide06_revenue_mix():
     log = np.array([9580, 23059])
     ads = np.array([7343, 9597])
 
-    ax.bar(years, mkt, width=0.52, color=RED, label="Marketplace & Collection (41%→17%)", zorder=3)
-    ax.bar(years, log, width=0.52, bottom=mkt, color=BLUE, label="Logistics & Warehousing (33%→59%)", zorder=3)
+    ax.bar(years, mkt, width=0.52, color=ORANGE, label="Marketplace & Collection (41%→17%)", zorder=3)
+    ax.bar(years, log, width=0.52, bottom=mkt, color=NAVY, label="Logistics & Warehousing (33%→59%)", zorder=3)
     ax.bar(years, ads, width=0.52, bottom=mkt + log, color=YELLOW, label="Advertising Services (25%→24%)", zorder=3)
 
     for i in range(2):
@@ -222,8 +224,9 @@ def make_slide06_revenue_mix():
         ax.text(i, mkt[i] + log[i] + ads[i] / 2, f"₹{ads[i]:,.0f}", ha="center", va="center", color=NAVY, fontsize=8.5, fontweight="bold")
 
     ax.grid(axis="y", color=GRID, linestyle="--", linewidth=0.6, zorder=0)
+    ax.set_ylim(0, 46000)
     ax.set_ylabel("₹ Crore", fontsize=9, color=SLATE)
-    ax.set_title("Flipkart Seller Revenue Mix Flip (+36% Total)", fontsize=10.5, fontweight="bold", color=NAVY, pad=10)
+    ax.set_title("Flipkart Seller Revenue Mix Flip (+36% Total)", fontsize=10.5, fontweight="bold", color=NAVY, pad=12)
     ax.legend(frameon=False, fontsize=7.5, loc="upper left", bbox_to_anchor=(0, -0.16), ncol=1)
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
@@ -251,18 +254,18 @@ def make_slide07_unit_economics():
         sub = ue[ue["Archetype"] == arch]
         x = np.arange(len(sub))
         w = 0.26
-        ax.bar(x - w, sub["Platform_Take_Rs"], width=w, color=BLUE, label="Platform Take (₹)", zorder=3)
+        ax.bar(x - w, sub["Platform_Take_Rs"], width=w, color=NAVY, label="Platform Take (₹)", zorder=3)
         ax.bar(x, sub["Direct_Cost_Rs"], width=w, color="#94A3B8", label="Direct Cost (₹)", zorder=3)
-        c_colors = [GREEN if v >= 0 else RED for v in sub["Contribution_Rs"]]
+        c_colors = [BLUE if v >= 0 else ORANGE for v in sub["Contribution_Rs"]]
         ax.bar(x + w, sub["Contribution_Rs"], width=w, color=c_colors, label="Contribution (₹)", zorder=3)
 
         for idx, (_, row) in enumerate(sub.iterrows()):
-            ax.text(idx - w, row["Platform_Take_Rs"] + 5, f"₹{row['Platform_Take_Rs']}", ha="center", fontsize=8, fontweight="bold", color=NAVY)
-            ax.text(idx, row["Direct_Cost_Rs"] + 5, f"₹{row['Direct_Cost_Rs']}", ha="center", fontsize=8, fontweight="bold", color=SLATE)
-            y_c = row["Contribution_Rs"] + (5 if row["Contribution_Rs"] >= 0 else -14)
+            ax.text(idx - w, row["Platform_Take_Rs"] + 8, f"₹{row['Platform_Take_Rs']}", ha="center", fontsize=8, fontweight="bold", color=NAVY)
+            ax.text(idx, row["Direct_Cost_Rs"] + 8, f"₹{row['Direct_Cost_Rs']}", ha="center", fontsize=8, fontweight="bold", color=SLATE)
+            y_c = row["Contribution_Rs"] + (8 if row["Contribution_Rs"] >= 0 else -16)
             sign = "+" if row["Contribution_Rs"] >= 0 else ""
             ax.text(idx + w, y_c, f"{sign}₹{row['Contribution_Rs']}", ha="center", fontsize=8.5, fontweight="bold",
-                    color=GREEN if row["Contribution_Rs"] >= 0 else RED)
+                    color=BLUE if row["Contribution_Rs"] >= 0 else ORANGE)
 
         ax.axhline(0, color=NAVY, linewidth=1)
         ax.grid(axis="y", color=GRID, linestyle="--", linewidth=0.6, zorder=0)
@@ -272,8 +275,8 @@ def make_slide07_unit_economics():
         ax.set_ylabel("₹ per Order", fontsize=9, color=SLATE)
         ax.spines["top"].set_visible(False)
         ax.spines["right"].set_visible(False)
-    ax1.set_ylim(0, 310)
-    ax2.set_ylim(-85, 175)
+    ax1.set_ylim(0, 345)
+    ax2.set_ylim(-95, 190)
     ax1.legend(frameon=False, fontsize=8, loc="upper right")
 
     plt.tight_layout(pad=1.5)
@@ -287,16 +290,16 @@ def make_slide08_retention():
     fig, ax = plt.subplots(figsize=(5.5, 3.3))
     metrics = ["Day-30\nRetention", "Spend to Bring\nUsers Back", "Spend to Win\nNew Users"]
     vals = [-41, -42, 10]
-    colors = [RED, RED, YELLOW]
+    colors = [ORANGE, RED, YELLOW]
     bars = ax.barh(metrics, vals, color=colors, height=0.52, zorder=3)
     ax.axvline(0, color=NAVY, linewidth=1)
     ax.grid(axis="x", color=GRID, linestyle="--", linewidth=0.6, zorder=0)
     for b, v in zip(bars, vals):
-        x = v + (2 if v >= 0 else -2)
+        x = v + (2.5 if v >= 0 else -2.5)
         ha = "left" if v >= 0 else "right"
         ax.text(x, b.get_y() + b.get_height() / 2, f"{v:+d}%", va="center", ha=ha,
                 fontsize=9.5, fontweight="bold", color=NAVY)
-    ax.set_xlim(-56, 24)
+    ax.set_xlim(-62, 28)
     ax.set_title("India Shopping Apps: Q4 '25 → Q2 '26 Change", fontsize=10, fontweight="bold", color=NAVY, pad=10)
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
