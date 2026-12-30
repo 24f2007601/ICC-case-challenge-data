@@ -17,28 +17,32 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # ---------------------------------------------------------------------------
-# 0. DESIGN SYSTEM (Matches Option 08 — White Minimal Luxury)
+# 0. DESIGN SYSTEM (Option 08 Editorial Luxury + Warm Cream Canvas)
 # ---------------------------------------------------------------------------
 NAVY = "#0B2A6B"       # Luxury Blue (Primary Brand / Headers)
 BLUE = "#2563EB"       # Royal Blue (Chart accent / Flipkart ribbon)
-YELLOW = "#FFCB00"     # Solar Yellow (Highlight 1)
-ORANGE = "#FF6A00"     # Accent Orange (Highlight 2)
-GREEN = "#1B8A5A"      # Semantic Positive (Bridge gains / breakeven)
-RED = "#C93B3B"        # Semantic Negative (Losses / risks)
-SLATE = "#1E293B"      # Body Text
-MUTED = "#64748B"      # Captions / Footnotes
-LIGHT_GRAY = "#F2F3F5" # Soft Grey (Cards / Surfaces)
-GRID = "#E2E8F0"       # Hairline Gridlines
+YELLOW = "#F5B800"     # Warm Solar Yellow (Highlight 1, legible on white)
+ORANGE = "#D95300"     # Editorial Orange (Highlight 2, high contrast)
+GREEN = "#166534"      # Deep Positive Green (Bridge gains / breakeven)
+RED = "#B91C1C"        # Deep Negative Red (Losses / risks)
+SLATE = "#2C3545"      # Warm Charcoal Body Text
+MUTED = "#6B655B"      # Warm Muted Captions / Footnotes
+LIGHT_GRAY = "#F8F4EC" # Warm Ivory Cream Pill / Callout Fill
+GRID = "#E5DDD0"       # Soft Sand Hairline Gridlines
 
 OUT_DIR = "generated_charts"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 plt.rcParams.update({
-    "font.family": "DejaVu Sans",
-    "axes.edgecolor": GRID,
-    "axes.linewidth": 0.8,
-    "figure.facecolor": "white",
-    "axes.facecolor": "white",
+    "font.family": "DejaVu Serif",
+    "axes.edgecolor": "#D6CEC0",
+    "axes.linewidth": 0.9,
+    "figure.facecolor": "#FFFFFF",
+    "axes.facecolor": "#FFFFFF",
+    "axes.titleweight": "bold",
+    "xtick.color": SLATE,
+    "ytick.color": SLATE,
+    "text.color": SLATE,
 })
 
 # ---------------------------------------------------------------------------
@@ -96,107 +100,144 @@ def make_slide03_chart():
     plt.close()
 
 # ---------------------------------------------------------------------------
-# 2. MODEL 3 & SLIDE 4 — 6-Business Portfolio 2x2 Matrix
+# 2. MODEL 3 & SLIDE 4 — 6-Business Portfolio 2x2 Matrix (Zero-Overlap!)
 # ---------------------------------------------------------------------------
 def make_slide04_portfolio():
+    # (label, x=Standalone Econ, y=Flywheel Fit, rev_cr, color, dx, dy, ha, is_proxy)
     data = [
-        ("Core Marketplace\n(PROTECT & PIVOT)", 2.0, 5.0, 16295, NAVY),
-        ("Ekart\n(SCALE 3PL)", 4.2, 4.5, 13194, BLUE),
-        ("Myntra\n(FIX & TIGHTEN)", 2.8, 4.0, 5243, YELLOW),
-        ("Flipkart Minutes\n(PRUNE & INTEGRATE)", 1.5, 4.2, 3500, ORANGE),  # est. size proxy
-        ("super.money\n(PAYMENTS ONLY)", 1.5, 3.5, 292, RED),
-        ("Cleartrip\n(PARTNER / EXIT)", 1.0, 1.2, 198, MUTED),
+        ("Core Marketplace\n₹16,295 cr · PROTECT & RESET", 2.0, 5.0, 16295, NAVY,   0.0,  0.58, "center", False),
+        ("Ekart\n₹13,194 cr (69% int.)\nSCALE 3PL",        4.2, 4.5, 13194, BLUE,   0.0, -0.78, "center", False),
+        ("Myntra\n₹5,243 cr · FIX & TIGHTEN",              2.8, 4.0,  5243, YELLOW, 0.25,  0.56, "center", False),
+        ("Flipkart Minutes*\n(Rev undisclosed)\nPRUNE & INTEGRATE", 1.5, 4.2, 3500, ORANGE, -0.78, 0.05, "center", True),
+        ("super.money\n₹292 cr · PAYMENTS ONLY",           1.5, 3.5,   292, RED,    0.05, -0.45, "left",   False),
+        ("Cleartrip\n₹198 cr · PARTNER / EXIT",            1.0, 1.2,   198, MUTED,  0.34,  0.00, "left",   False),
     ]
-    df = pd.DataFrame(data, columns=["Business", "Standalone_Econ", "Flywheel_Fit", "Revenue_Cr", "Color"])
+    df = pd.DataFrame(data, columns=[
+        "Business", "Standalone_Econ", "Flywheel_Fit", "Revenue_Cr", "Color", "dx", "dy", "ha", "is_proxy"
+    ])
     print("\n=== MODEL 3A: PORTFOLIO SCORECARD ===")
     print(df[["Business", "Standalone_Econ", "Flywheel_Fit", "Revenue_Cr"]].to_string(index=False))
 
-    fig, ax = plt.subplots(figsize=(7.6, 4.8))
-    ax.axvspan(0.5, 3.0, ymin=0.5, ymax=1.0, color="#EFF6FF", alpha=0.6)
-    ax.axvspan(3.0, 5.2, ymin=0.5, ymax=1.0, color="#ECFDF5", alpha=0.7)
-    ax.axvspan(0.5, 3.0, ymin=0.0, ymax=0.5, color="#FEF2F2", alpha=0.6)
-    ax.axvline(3.0, color=GRID, linestyle="--", linewidth=1)
-    ax.axhline(3.0, color=GRID, linestyle="--", linewidth=1)
+    fig, ax = plt.subplots(figsize=(8.6, 5.1))
+    ax.axvspan(0.4, 3.0, ymin=0.49, ymax=1.0, color="#EFF6FF", alpha=0.55)
+    ax.axvspan(3.0, 5.2, ymin=0.49, ymax=1.0, color="#ECFDF5", alpha=0.65)
+    ax.axvspan(0.4, 3.0, ymin=0.0, ymax=0.49, color="#FEF2F2", alpha=0.55)
+    ax.axvline(3.0, color=GRID, linestyle="--", linewidth=1.1)
+    ax.axhline(3.0, color=GRID, linestyle="--", linewidth=1.1)
 
     for _, r in df.iterrows():
-        size = max(280, r["Revenue_Cr"] * 0.14)
+        size = max(280, r["Revenue_Cr"] * 0.13)
+        ls = "--" if r["is_proxy"] else "-"
+        lw = 1.8 if r["is_proxy"] else 1.2
+        alpha = 0.78 if r["is_proxy"] else 0.92
         ax.scatter(r["Standalone_Econ"], r["Flywheel_Fit"], s=size, color=r["Color"],
-                   edgecolors=NAVY, linewidth=1.2, alpha=0.88, zorder=4)
-        dx, dy = 0.0, 0.34
-        if "super.money" in r["Business"]:
-            dx, dy = 0.18, -0.36
-        if "Minutes" in r["Business"]:
-            dx, dy = -0.05, -0.44
-        ax.text(r["Standalone_Econ"] + dx, r["Flywheel_Fit"] + dy, r["Business"],
-                ha="center", va="center", fontsize=8, fontweight="bold", color=NAVY,
-                bbox=dict(boxstyle="round,pad=0.22", facecolor="white", edgecolor="none", alpha=0.85),
-                zorder=6)
+                   edgecolors=NAVY, linewidth=lw, linestyle=ls, alpha=alpha, zorder=4)
+        tx = r["Standalone_Econ"] + r["dx"]
+        ty = r["Flywheel_Fit"] + r["dy"]
+        ax.annotate(
+            r["Business"],
+            xy=(r["Standalone_Econ"], r["Flywheel_Fit"]),
+            xytext=(tx, ty),
+            ha=r["ha"], va="center",
+            fontsize=7.6, fontweight="bold", color=NAVY,
+            bbox=dict(boxstyle="round,pad=0.25", facecolor="white", edgecolor="#E2E8F0", linewidth=0.7, alpha=0.95),
+            arrowprops=dict(arrowstyle="-", color="#94A3B8", lw=0.8, shrinkA=2, shrinkB=10),
+            zorder=6,
+        )
 
-    ax.text(0.65, 5.45, "FIX / RESTRUCTURE\n(High fit, weak profit)", fontsize=7.5, color=SLATE, fontweight="bold", va="top")
-    ax.text(4.05, 5.45, "SCALE & PROTECT\n(High fit, strong econ)", fontsize=7.5, color=BLUE, fontweight="bold", ha="center", va="top")
-    ax.text(0.65, 0.62, "PARTNER / EXIT\n(Low fit, cash drain)", fontsize=7.5, color=RED, fontweight="bold", va="bottom")
+    ax.text(0.50, 5.58, "FIX / RESTRUCTURE\n(High fit, weak profit)", fontsize=7.4, color=SLATE, fontweight="bold", va="top")
+    ax.text(4.10, 5.58, "SCALE & PROTECT\n(High fit, strong econ)", fontsize=7.4, color=BLUE, fontweight="bold", ha="center", va="top")
+    ax.text(0.50, 0.52, "PARTNER / EXIT\n(Low fit, cash drain)", fontsize=7.4, color=RED, fontweight="bold", va="bottom")
 
-    ax.set_xlim(0.5, 5.2)
-    ax.set_ylim(0.5, 5.7)
+    ax.set_xlim(0.25, 5.2)
+    ax.set_ylim(0.35, 5.8)
     ax.set_xlabel("Standalone Economics Score (1 = Heavy Loss, 5 = Profitable)", fontsize=9.5, color=NAVY, fontweight="bold")
-    ax.set_ylabel("Strategic Flywheel Fit (1 = Low, 5 = Core)", fontsize=9.5, color=NAVY, fontweight="bold")
-    ax.set_title("Flipkart 6-Business Portfolio Triage (Bubble = FY26 Revenue)", fontsize=11, fontweight="bold", color=NAVY, pad=10)
+    ax.set_ylabel("Fit with Core Marketplace (1 = Low, 5 = High)", fontsize=9.5, color=NAVY, fontweight="bold")
+    ax.set_title("Flipkart 6-Business Portfolio Triage (Bubble = FY26 Standalone Revenue)", fontsize=11, fontweight="bold", color=NAVY, pad=12)
+    fig.text(0.5, 0.01, "*Flipkart Minutes revenue is undisclosed; dashed bubble represents an illustrative size proxy.",
+             ha="center", fontsize=7.3, color=MUTED, style="italic")
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
 
-    plt.tight_layout()
+    plt.tight_layout(rect=[0, 0.03, 1, 1])
     plt.savefig(os.path.join(OUT_DIR, "slide04_portfolio_2x2.png"), dpi=300, bbox_inches="tight")
     plt.close()
 
 # ---------------------------------------------------------------------------
-# 3. MODEL 1 & SLIDE 5 — FY26 -> Run-Rate FY27/28 EBITDA Bridge
+# 3. MODEL 1 & SLIDE 5 — Synced Directly to Model1_EBITDA_Bridge.xlsx (Base, FY28)
 # ---------------------------------------------------------------------------
 def make_slide05_ebitda_bridge():
     steps = [
-        ("FY26 Adj.\nEBITDA", -5891, "start"),
-        ("Ads Growth\n(+25% rev)", 1800, "pos"),
-        ("Cleartrip\nExit/Partner", 750, "pos"),
-        ("super.money\nMktg Cut", 250, "pos"),
-        ("Myntra Ad\nDiscipline", 600, "pos"),
-        ("Ekart 3PL &\nFreight", 550, "pos"),
-        ("Minutes\nPrune*", 1100, "pos"),
-        ("Core Ops &\nReturns", 950, "pos"),
-        ("Target\nRun-Rate", 109, "total"),
+        ("FY26\nEBITDA", -5891, "start"),
+        ("Ads\nGrowth", 4031, "pos"),
+        ("0% Comm.\nAnn.", -538, "neg"),
+        ("Delivery\nGST", -300, "neg"),
+        ("Logistics\nCost", 686, "pos"),
+        ("Overhead\n& Tech", 496, "pos"),
+        ("Seller\nMix", 380, "pos"),
+        ("Cleartrip\n(Cut+Exit)", 479, "pos"),
+        ("super.\nMktg", 116, "pos"),
+        ("Myntra\nTurn.", 370, "pos"),
+        ("Ekart\n3PL", 56, "pos"),
+        ("Minutes\nPrune*", 765, "pos"),
+        ("FY28 Base\nEBITDA", 649, "total"),
     ]
     df = pd.DataFrame(steps, columns=["Lever", "Impact_Cr", "Type"])
     total_check = df.loc[df["Type"] != "total", "Impact_Cr"].sum()
-    assert total_check == 109, f"Bridge mismatch: {total_check}"
-    print("\n=== MODEL 1: EBITDA BRIDGE (CHECK PASSED = +₹109 Cr) ===")
+    assert abs(total_check - 649) <= 1, f"Bridge mismatch: {total_check} (expected 649±1)"
+    print(f"\n=== MODEL 1: EBITDA BRIDGE — SYNCED TO Model1_EBITDA_Bridge.xlsx (Exact = +₹649 Cr, rounded sum = +₹{total_check} Cr) ===")
     print(df.to_string(index=False))
 
-    fig, ax = plt.subplots(figsize=(10.5, 4.3))
+    fig, ax = plt.subplots(figsize=(11.4, 4.9))
     running = 0
     for i, r in df.iterrows():
+        val = r["Impact_Cr"]
         if r["Type"] == "start":
-            bottom, height, color = r["Impact_Cr"], abs(r["Impact_Cr"]), RED
-            running = r["Impact_Cr"]
-            label = f"₹{r['Impact_Cr']:,.0f}"
+            bottom, height, color = val, abs(val), RED
+            running = val
+            label = f"−₹{abs(val):,.0f}"
+            y_text, va = bottom - 180, "top"
         elif r["Type"] == "total":
-            bottom, height, color = 0, r["Impact_Cr"], NAVY
-            label = f"+₹{r['Impact_Cr']:,.0f}"
+            bottom, height, color = 0, val, NAVY
+            label = f"+₹{val:,.0f}"
+            y_text, va = val + 140, "bottom"
+        elif val >= 0:
+            bottom, height, color = running, val, GREEN
+            running += val
+            label = f"+{val:,.0f}"
+            y_text, va = bottom + height + 110, "bottom"
         else:
-            bottom = running
-            height = r["Impact_Cr"]
-            running += height
-            color = GREEN
-            label = f"+{height:,.0f}"
-        ax.bar(i, height, bottom=bottom, width=0.62, color=color, edgecolor="white", linewidth=0.8, zorder=3)
-        y_text = (bottom - 260) if r["Type"] == "start" else (bottom + height + 130)
-        ax.text(i, y_text, label, ha="center", va="bottom" if r["Type"] != "start" else "top",
-                fontsize=8.2, fontweight="bold", color=NAVY)
+            height = abs(val)
+            bottom = running + val
+            running += val
+            color = ORANGE
+            label = f"−{height:,.0f}"
+            y_text, va = bottom - 110, "top"
+
+        ax.bar(i, height, bottom=bottom, width=0.66, color=color, edgecolor="white", linewidth=0.8, zorder=3)
+        ax.text(i, y_text, label, ha="center", va=va, fontsize=7.6, fontweight="bold",
+                color=NAVY if r["Type"] != "neg" else "#C2410C")
+
+        # Subtle dashed connector to next step
+        if i < len(df) - 1 and r["Type"] != "total":
+            ax.plot([i + 0.33, i + 0.67], [running, running], color="#94A3B8", linestyle="--", linewidth=0.75, zorder=2)
 
     ax.axhline(0, color=NAVY, linewidth=1.1, zorder=4)
     ax.grid(axis="y", color=GRID, linestyle="--", linewidth=0.6, zorder=0)
     ax.set_xticks(range(len(df)))
-    ax.set_xticklabels(df["Lever"], fontsize=8)
+    ax.set_xticklabels(df["Lever"], fontsize=7.4)
     ax.set_ylabel("₹ Crore", fontsize=9.5, color=SLATE)
-    ax.set_ylim(-6800, 950)
-    ax.set_title("FY26 → Target Run-Rate Adjusted EBITDA Bridge (₹ Cr, Consolidated)", fontsize=11.5, fontweight="bold", color=NAVY, pad=10)
+    ax.set_ylim(-6850, 1450)
+    ax.set_title("FY26 → FY28 Base Scenario Adjusted EBITDA Bridge (₹ Cr, Consolidated)", fontsize=11.5, fontweight="bold", color=NAVY, pad=12)
+
+    # Scenario comparison pill from Model1_EBITDA_Bridge.xlsx
+    ax.text(
+        0.99, 0.05,
+        "Model 1 Scenarios — FY28: Conservative −₹4,115 Cr  |  Base +₹649 Cr  |  Aggressive +₹6,039 Cr\nQ4 FY27 Base Exit Run-Rate: −₹3,089 Cr  (*Minutes = ₹255 cr pruning + ₹510 cr slower openings)",
+        transform=ax.transAxes, ha="right", va="bottom", fontsize=7.1, color=NAVY,
+        bbox=dict(boxstyle="round,pad=0.35", facecolor=LIGHT_GRAY, edgecolor=GRID, linewidth=0.8),
+    )
+
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
 
@@ -337,6 +378,154 @@ def make_appendix_heatmap():
     plt.savefig(os.path.join(OUT_DIR, "appendix_minutes_heatmap.png"), dpi=300, bbox_inches="tight")
     plt.close()
 
+# ---------------------------------------------------------------------------
+# 8. SLIDE 5 — Model 1 EBITDA Scenario Comparison (₹ Cr, Consolidated)
+# ---------------------------------------------------------------------------
+def make_slide05_scenarios():
+    labels = ["FY26\nActual", "Q4 FY27\nBase Exit", "FY28\nCons.", "FY28\nBase", "FY28\nAggr."]
+    vals = [-5891, -3089, -4115, 649, 6039]
+    colors = [RED, "#64748B", ORANGE, GREEN, NAVY]
+
+    fig, ax = plt.subplots(figsize=(5.5, 2.45))
+    bars = ax.bar(labels, vals, color=colors, width=0.56, zorder=3)
+    ax.axhline(0, color=NAVY, linewidth=1.0, zorder=4)
+    ax.grid(axis="y", color=GRID, linestyle="--", linewidth=0.6, zorder=0)
+    for b, v in zip(bars, vals):
+        y = v + (280 if v >= 0 else -300)
+        va = "bottom" if v >= 0 else "top"
+        txt = f"+₹{v:,.0f}" if v >= 0 else f"−₹{abs(v):,.0f}"
+        ax.text(b.get_x() + b.get_width() / 2, y, txt, ha="center", va=va,
+                fontsize=7.7, fontweight="bold", color=NAVY)
+    ax.set_ylim(-7400, 7600)
+    ax.set_ylabel("₹ Crore", fontsize=8.5, color=SLATE)
+    ax.tick_params(axis="x", labelsize=7.7)
+    ax.tick_params(axis="y", labelsize=7.5)
+    ax.set_title("Model 1 Scenarios: Adj. EBITDA (₹ Cr, Cons.)", fontsize=9.8, fontweight="bold", color=NAVY, pad=8)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+
+    plt.tight_layout()
+    plt.savefig(os.path.join(OUT_DIR, "slide05_scenarios.png"), dpi=300, bbox_inches="tight")
+    plt.close()
+
+# ---------------------------------------------------------------------------
+# 9. SLIDE 6 — FY26 Peer Scale & Losses (Verified Scraped Filings)
+# ---------------------------------------------------------------------------
+def make_slide06_competitors():
+    peers = ["Amazon India*\n(Combined)", "Flipkart Internet\n(Standalone)", "Meesho\n(0% Comm., Cons.)"]
+    revs = [39144, 16295, 12626]
+    losses = [-2793, -5498, -1358]
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(6.2, 2.75))
+    b1 = ax1.bar(peers, revs, color=[BLUE, NAVY, YELLOW], width=0.55, zorder=3)
+    ax1.grid(axis="y", color=GRID, linestyle="--", linewidth=0.6, zorder=0)
+    for b, v in zip(b1, revs):
+        ax1.text(b.get_x() + b.get_width() / 2, v + 1000, f"₹{v:,.0f}", ha="center", va="bottom",
+                 fontsize=7.2, fontweight="bold", color=NAVY)
+    ax1.set_ylim(0, 47500)
+    ax1.set_title("FY26 Revenue (₹ Cr)", fontsize=9.5, fontweight="bold", color=NAVY, pad=8)
+    ax1.tick_params(axis="x", labelsize=6.8)
+    ax1.tick_params(axis="y", labelsize=7.2)
+    ax1.spines["top"].set_visible(False)
+    ax1.spines["right"].set_visible(False)
+
+    b2 = ax2.bar(peers, losses, color=[ORANGE, RED, "#64748B"], width=0.55, zorder=3)
+    ax2.axhline(0, color=NAVY, linewidth=1.0)
+    ax2.grid(axis="y", color=GRID, linestyle="--", linewidth=0.6, zorder=0)
+    for b, v in zip(b2, losses):
+        ax2.text(b.get_x() + b.get_width() / 2, v - 220, f"−₹{abs(v):,.0f}", ha="center", va="top",
+                 fontsize=7.2, fontweight="bold", color=NAVY)
+    ax2.set_ylim(-6900, 500)
+    ax2.set_title("FY26 Net Loss (₹ Cr)", fontsize=9.5, fontweight="bold", color=NAVY, pad=8)
+    ax2.tick_params(axis="x", labelsize=6.8)
+    ax2.tick_params(axis="y", labelsize=7.2)
+    ax2.spines["top"].set_visible(False)
+    ax2.spines["right"].set_visible(False)
+
+    fig.text(0.5, -0.02, "*Amazon India sums Seller, Retail, Pay & Wholesale (Seller Services alone: ₹34,967 cr rev, −₹390 cr loss).",
+             ha="center", fontsize=6.4, color=MUTED, style="italic")
+    plt.tight_layout(pad=1.0)
+    plt.savefig(os.path.join(OUT_DIR, "slide06_competitors.png"), dpi=300, bbox_inches="tight")
+    plt.close()
+
+# ---------------------------------------------------------------------------
+# 10. SLIDE 8 — Flipkart Black Membership ARR Potential (₹1,499/yr)
+# ---------------------------------------------------------------------------
+def make_slide08_black_upside():
+    stages = ["Current\n(0.35% · 7.6L)", "Midpoint\n(1.0% · 22L)", "Target\n(2.0% · 44L)"]
+    arr_cr = [114, 330, 660]  # 7.6L, 22L, 44L x Rs 1,499 / yr
+    colors = ["#94A3B8", BLUE, NAVY]
+
+    fig, ax = plt.subplots(figsize=(5.5, 2.3))
+    bars = ax.bar(stages, arr_cr, color=colors, width=0.52, zorder=3)
+    ax.grid(axis="y", color=GRID, linestyle="--", linewidth=0.6, zorder=0)
+    for b, v in zip(bars, arr_cr):
+        ax.text(b.get_x() + b.get_width() / 2, v + 22, f"₹{v} cr/yr", ha="center", va="bottom",
+                fontsize=8.2, fontweight="bold", color=NAVY)
+    ax.set_ylim(0, 810)
+    ax.set_ylabel("₹ Cr / year", fontsize=8.5, color=SLATE)
+    ax.tick_params(axis="x", labelsize=7.8)
+    ax.tick_params(axis="y", labelsize=7.5)
+    ax.set_title("Flipkart Black Revenue Potential (on 22 cr MAU)", fontsize=9.6, fontweight="bold", color=NAVY, pad=8)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+
+    plt.tight_layout()
+    plt.savefig(os.path.join(OUT_DIR, "slide08_black_upside.png"), dpi=300, bbox_inches="tight")
+    plt.close()
+
+# ---------------------------------------------------------------------------
+# 11. APPENDIX A1 — Subsidiary Standalone FY25 vs FY26 Snapshot
+# ---------------------------------------------------------------------------
+def make_appendix_entity_chart():
+    entities = ["Myntra", "Cleartrip", "super.money", "Ekart*"]
+    fy25_rev = [6064, 164, 89, 13779]
+    fy26_rev = [5243, 198, 292, 13194]
+    fy25_net = [549, -628, -148, -1508]
+    fy26_net = [-579, -805, -264, -26]
+
+    x = np.arange(len(entities))
+    w = 0.35
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10.2, 3.0))
+
+    b1 = ax1.bar(x - w/2, fy25_rev, width=w, color="#94A3B8", label="FY25", zorder=3)
+    b2 = ax1.bar(x + w/2, fy26_rev, width=w, color=NAVY, label="FY26", zorder=3)
+    ax1.grid(axis="y", color=GRID, linestyle="--", linewidth=0.6, zorder=0)
+    for grp in (b1, b2):
+        for b in grp:
+            h = b.get_height()
+            ax1.text(b.get_x() + b.get_width()/2, h + 300, f"{h:,.0f}", ha="center", va="bottom",
+                     fontsize=6.8, fontweight="bold", color=NAVY)
+    ax1.set_xticks(x); ax1.set_xticklabels(entities, fontsize=8.2, fontweight="bold")
+    ax1.set_ylim(0, 16200)
+    ax1.set_title("Standalone Revenue (₹ Cr)", fontsize=10, fontweight="bold", color=NAVY, pad=8)
+    ax1.legend(frameon=False, fontsize=8)
+    ax1.spines["top"].set_visible(False); ax1.spines["right"].set_visible(False)
+
+    b3 = ax2.bar(x - w/2, fy25_net, width=w, color="#94A3B8", label="FY25", zorder=3)
+    b4 = ax2.bar(x + w/2, fy26_net, width=w, color=ORANGE, label="FY26", zorder=3)
+    ax2.axhline(0, color=NAVY, linewidth=1.0)
+    ax2.grid(axis="y", color=GRID, linestyle="--", linewidth=0.6, zorder=0)
+    for grp in (b3, b4):
+        for b in grp:
+            v = b.get_height()
+            y = v + (60 if v >= 0 else -70)
+            va = "bottom" if v >= 0 else "top"
+            txt = f"+{v:,.0f}" if v >= 0 else f"−{abs(v):,.0f}"
+            ax2.text(b.get_x() + b.get_width()/2, y, txt, ha="center", va=va,
+                     fontsize=6.8, fontweight="bold", color=NAVY)
+    ax2.set_xticks(x); ax2.set_xticklabels(entities, fontsize=8.2, fontweight="bold")
+    ax2.set_ylim(-1950, 950)
+    ax2.set_title("Standalone Net Profit / Loss (₹ Cr)", fontsize=10, fontweight="bold", color=NAVY, pad=8)
+    ax2.legend(frameon=False, fontsize=8, loc="upper right")
+    ax2.spines["top"].set_visible(False); ax2.spines["right"].set_visible(False)
+
+    fig.text(0.5, -0.02, "*Ekart figures from ICC '27 Pre-Case Fig. 9 (69% internal revenue). Myntra FY25 profit included a deferred tax credit.",
+             ha="center", fontsize=6.8, color=MUTED, style="italic")
+    plt.tight_layout(pad=1.2)
+    plt.savefig(os.path.join(OUT_DIR, "appendix_entity_fy25_fy26.png"), dpi=300, bbox_inches="tight")
+    plt.close()
+
 if __name__ == "__main__":
     make_slide03_chart()
     make_slide04_portfolio()
@@ -345,4 +534,8 @@ if __name__ == "__main__":
     make_slide07_unit_economics()
     make_slide08_retention()
     make_appendix_heatmap()
-    print(f"\nDone! Saved 7 slide-ready PNG charts to ./{OUT_DIR}/")
+    make_slide05_scenarios()
+    make_slide06_competitors()
+    make_slide08_black_upside()
+    make_appendix_entity_chart()
+    print(f"\nDone! Saved 11 slide-ready PNG charts to ./{OUT_DIR}/")

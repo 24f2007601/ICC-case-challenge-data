@@ -1,29 +1,29 @@
 {
   "meta": {
     "title": "Flipkart: From Growth to Self-Funded Profit",
-    "author": "Team [Team Name] (Prithibe, Shagnik, Srijit, Ashraful, Ipsita)",
-    "date": "December 2026",
-    "footer": "ICC '27 Round 1  ·  Flipkart Board Strategy Brief",
+    "author": "The Mavericks",
+    "date": "",
+    "footer": "The Mavericks  ·  Flipkart Board Case Study",
     "page_numbers": true
   },
   "theme": {
-    "bg": "FFFFFF",
-    "surface": "F2F3F5",
+    "bg": "F8F4EC",
+    "surface": "FFFFFF",
     "ink": "0B2A6B",
-    "muted": "475569",
-    "line": "CBD5E1",
+    "muted": "6B655B",
+    "line": "DFD7C8",
     "dark": "0B2A6B",
-    "accents": ["2563EB", "FFCB00", "FF6A00", "1B8A5A"],
-    "series": ["0B2A6B", "2563EB", "FFCB00", "FF6A00", "C93B3B"],
-    "display": "Playfair Display",
-    "body": "Inter",
+    "accents": ["2563EB", "F5B800", "D95300", "166534"],
+    "series": ["0B2A6B", "2563EB", "F5B800", "D95300", "B91C1C"],
+    "display": "Georgia",
+    "body": "Trebuchet MS",
     "mono": "Courier New",
-    "radius": 0.08,
-    "card": "fill",
-    "header": "rule",
+    "radius": 0.02,
+    "card": "outline",
+    "header": "kicker",
     "kicker": "caps",
-    "tracking": -10,
-    "title_size": 24
+    "tracking": 0,
+    "title_size": 19.5
   },
   "slides": []
 }

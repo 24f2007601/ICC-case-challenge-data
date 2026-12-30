@@ -1,0 +1,3 @@
+[WARN] slide 5: Four 'custom' slides in a row. Vary the layout to keep the rhythm.
+[WARN] slide 11: Table text shrank to 9.0 pt to fit: cut rows or columns, shorten cells to a few words, or split the table across slides.
+[INFO] deck: Every slide uses the same tone. Use dark or accent tones for dividers, questions and statements.

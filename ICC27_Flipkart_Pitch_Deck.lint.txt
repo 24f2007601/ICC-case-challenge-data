@@ -1,7 +1,1 @@
-[WARN] deck: Font 'Playfair Display' (display) is not in the cross-device safe list; it will fall back on machines without it. Safe: Arial, Arial Black, Georgia, Times New Roman, Trebuchet MS, Verdana, Courier New, Calibri, Cambria
-[WARN] deck: Font 'Inter' (body) is not in the cross-device safe list; it will fall back on machines without it. Safe: Arial, Arial Black, Georgia, Times New Roman, Trebuchet MS, Verdana, Courier New, Calibri, Cambria
-[WARN] slide 6: Table text shrank to 10.0 pt to fit: cut rows or columns, shorten cells to a few words, or split the table across slides.
-[WARN] slide 9: Four 'custom' slides in a row. Vary the layout to keep the rhythm.
-[INFO] deck: No metrics for font 'Inter'; its text was measured as Arial, so check those slides in the render.
-[INFO] deck: No metrics for font 'Playfair Display'; its text was measured as Arial, so check those slides in the render.
-[INFO] slide 1: Placeholder to resolve or report in the handoff: "Team [Team Name]: Prithibe, Shagnik, Srijit, Ashraful and Ipsita"
+[WARN] slide 5: Four 'custom' slides in a row. Vary the layout to keep the rhythm.

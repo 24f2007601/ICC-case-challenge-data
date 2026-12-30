@@ -1,308 +1,261 @@
 [
   {
-    "layout": "cover",
+    "layout": "custom",
     "tone": "light",
-    "kicker": "Indian Case Challenge 2027 · Business Club, IIT Kharagpur · Round 1",
-    "title": "Flipkart: From Growth to Self-Funded Profit",
-    "subtitle": "An integrated turnaround plan to close the FY26 EBITDA gap, rebuild seller economics, and improve customer retention ahead of a 2028 IPO.",
-    "author": "Team [Team Name]: Prithibe, Shagnik, Srijit, Ashraful and Ipsita",
-    "date": "December 2026",
-    "note": "Board Strategy Brief · FY 2026–27",
-    "tags": ["Portfolio Triage", "Seller Economics", "Retention & AI", "2028 IPO"],
-    "notes": "Good evening. We are presenting a self-funded turnaround plan for Flipkart ahead of Rohit Bhagat's arrival as CEO in February 2027. Every number in this deck separates consolidated group filings from standalone marketplace results. Our goal is a clear, practical roadmap that reaches EBITDA breakeven without raising fresh equity."
+    "kicker": "",
+    "title": "",
+    "notes": "Welcome. We are Team The Mavericks: Prithibe, Shagnik, Srijit, Ashraful, and Ipsita. This business case study outlines a self-funded path for Flipkart from a Rs 5,891 crore FY26 EBITDA loss to a Rs 649 crore profit in FY28 Base, using verified consolidated and standalone filings.",
+    "elements": [
+      {"type": "rect", "x": 0.90, "y": 1.15, "w": 11.53, "h": 5.20, "fill": "FFFFFF", "line": "DFD7C8", "line_w": 1.0, "radius": 0.02},
+      {"type": "text", "x": 1.45, "y": 1.65, "w": 10.43, "h": 0.34, "size": 10, "bold": true, "color": "B84300", "on": "FFFFFF", "text": "BUSINESS CASE STUDY  ·  FY26 TO FY28"},
+      {"type": "text", "x": 1.45, "y": 2.08, "w": 10.43, "h": 1.56, "size": 38, "bold": true, "font": "Georgia", "color": "0B2A6B", "on": "FFFFFF", "text": "Flipkart: From Growth\nto Self-Funded Profit"},
+      {"type": "line", "x": 1.45, "y": 3.86, "w": 2.60, "color": "F5B800", "weight": 3.0},
+      {"type": "rect", "x": 1.45, "y": 4.22, "w": 10.43, "h": 1.58, "fill": "0B2A6B", "radius": 0.02},
+      {"type": "text", "x": 1.80, "y": 4.44, "w": 9.73, "h": 0.42, "size": 11, "bold": true, "color": "F5B800", "on": "0B2A6B", "text": "PRESENTED BY"},
+      {"type": "text", "x": 1.80, "y": 4.78, "w": 9.73, "h": 0.48, "size": 24, "bold": true, "font": "Georgia", "color": "FFFFFF", "on": "0B2A6B", "text": "Team The Mavericks"},
+      {"type": "text", "x": 1.80, "y": 5.26, "w": 9.73, "h": 0.38, "size": 12, "color": "E5DDD0", "on": "0B2A6B", "text": "Prithibe   ·   Shagnik   ·   Srijit   ·   Ashraful   ·   Ipsita"}
+    ]
   },
   {
     "layout": "custom",
     "tone": "light",
     "kicker": "Executive summary",
-    "title": "Three linked moves close the Rs 5,891 cr EBITDA gap and prepare a 2028 IPO",
-    "source": "Sources: ICC '27 Pre-Case (Dec 2026); MCA consolidated FY26 filings; team run-rate models.",
-    "notes": "This slide captures the entire deck in one glance. Flipkart does not lack growth; it faces a capital-efficiency and monetisation-mix problem. Our three moves work together: ring-fence cash drains and prune Tier-2 dark stores, shift sellers from dying commissions to ads and logistics, and fix low-cost retention before spending on AI.",
+    "title": "One self-funded plan turns a Rs 5,891 cr FY26 EBITDA loss into Rs 649 cr profit by FY28",
+    "source": "Sources: ICC '27 Pre-Case (Dec 2026); MCA consolidated FY26 filings; Model 1 EBITDA Bridge (Base case).",
+    "notes": "Start here for the whole argument in thirty seconds. Flipkart grew group revenue 18.2% to Rs 1,45,880 crore, so the problem is spending efficiency and fee mix, not demand. Net loss was Rs 8,468 crore and borrowings hit Rs 13,708 crore. Our three linked actions move consolidated EBITDA from minus Rs 5,891 crore in FY26 to plus Rs 649 crore in FY28 Base without raising new equity.",
     "elements": [
-      {"type": "rect", "x": 0.75, "y": 1.88, "w": 11.83, "h": 0.78, "fill": "0B2A6B", "radius": 0.06},
-      {"type": "text", "x": 1.0, "y": 1.97, "w": 11.33, "h": 0.62, "valign": "m", "size": 13.5, "bold": true, "color": "FFFFFF", "on": "0B2A6B", "text": "Flipkart does not have a growth problem; it has a capital-efficiency and fee-mix problem. Synchronised action across portfolio, sellers, and retention funds growth internally while defending 50–60% GMV share."},
+      {"type": "rect", "x": 0.75, "y": 1.80, "w": 11.83, "h": 0.74, "fill": "0B2A6B", "radius": 0.02},
+      {"type": "text", "x": 1.00, "y": 1.88, "w": 11.33, "h": 0.58, "valign": "m", "size": 11.6, "bold": true, "color": "FFFFFF", "on": "0B2A6B", "text": "Core recommendation: Stop chasing every quick-commerce pin code and funding losing units with debt. Cut cash drains, earn more from ads and logistics, and fix retention before new AI spending."},
 
-      {"type": "card", "x": 0.75, "y": 2.92, "w": 3.74, "h": 2.15, "tab": "2563EB", "title": "01 · Portfolio and debt (Q1)", "items": ["Scale Ekart 3PL beyond 69% parent base", "Partner or exit Cleartrip; cap super.money ads", "Prune Tier-2 Minutes; keep metro nodes", "Sell Rs 3,500+ cr stakes to trim debt"]},
-      {"type": "card", "x": 4.79, "y": 2.92, "w": 3.74, "h": 2.15, "tab": "FFCB00", "title": "02 · Seller economics (Q2)", "items": ["Complete shift to ads, logistics, services", "Tailor 3 tribes: brands, SMBs, Tier 2+", "Reform Aug 2026 delay penalties", "Use GST-registered 3PL for 5% rule"]},
-      {"type": "card", "x": 8.84, "y": 2.92, "w": 3.74, "h": 2.15, "tab": "FF6A00", "title": "03 · Tech and loyalty (Q3)", "items": ["Fix return and Open Box trust leaks", "Fold Minutes into core app with One ID", "Grow Flipkart Black from 0.35% to 2.0%", "Run low-cost fixes before new AI bets"]},
+      {"type": "rect", "x": 0.75, "y": 2.68, "w": 11.83, "h": 0.46, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 0.90, "y": 2.71, "w": 11.53, "h": 0.40, "valign": "m", "size": 9.0, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "FLOW:  1. Problem (S3)  →  2. Portfolio & Profit (S4–S5)  →  3. Sellers (S6–S7)  →  4. Retention & Tech (S8)  →  5. 100-Day Plan (S9–S10)"},
 
-      {"type": "rect", "x": 0.75, "y": 5.34, "w": 2.75, "h": 1.15, "fill": "F2F3F5", "line": "E2E8F0", "radius": 0.06},
-      {"type": "stat", "x": 0.9, "y": 5.46, "w": 2.45, "value": "1.46L cr", "label": "FY26 group revenue (+18% YoY)", "size": 24},
+      {"type": "rect", "x": 0.75, "y": 3.28, "w": 3.74, "h": 1.94, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 0.95, "y": 3.44, "w": 3.34, "h": 0.30, "size": 10.2, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "01   Portfolio & debt (Q1)"},
+      {"type": "line", "x": 0.95, "y": 3.78, "w": 3.34, "color": "DFD7C8", "weight": 0.8},
+      {"type": "text", "x": 0.95, "y": 3.92, "w": 3.34, "h": 1.18, "size": 9.3, "color": "2C3545", "on": "FFFFFF", "bullets": true, "text": "Grow Ekart external 3PL past 31%\nExit Cleartrip; cap super.money ads\nSlow Tier-2 Minutes store openings\nSell Rs 3,500+ cr stakes to cut debt"},
 
-      {"type": "rect", "x": 3.77, "y": 5.34, "w": 2.75, "h": 1.15, "fill": "F2F3F5", "line": "E2E8F0", "radius": 0.06},
-      {"type": "stat", "x": 3.92, "y": 5.46, "w": 2.45, "value": "+109 cr", "label": "Target run-rate EBITDA (FY27–28)", "size": 24},
+      {"type": "rect", "x": 4.79, "y": 3.28, "w": 3.74, "h": 1.94, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 4.99, "y": 3.44, "w": 3.34, "h": 0.30, "size": 10.2, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "02   Seller economics (Q2)"},
+      {"type": "line", "x": 4.99, "y": 3.78, "w": 3.34, "color": "DFD7C8", "weight": 0.8},
+      {"type": "text", "x": 4.99, "y": 3.92, "w": 3.34, "h": 1.18, "size": 9.3, "color": "2C3545", "on": "FFFFFF", "bullets": true, "text": "Replace % fees with ads & shipping\n3 seller groups: brands, SMBs, Tier 2+\nFix Aug 2026 flat delay penalties\nUse GST-registered 3PL (5% rule)"},
 
-      {"type": "rect", "x": 6.80, "y": 5.34, "w": 2.75, "h": 1.15, "fill": "F2F3F5", "line": "E2E8F0", "radius": 0.06},
-      {"type": "stat", "x": 6.95, "y": 5.46, "w": 2.45, "value": "3,500+ cr", "label": "Asset-sale debt paydown target", "size": 24},
+      {"type": "rect", "x": 8.84, "y": 3.28, "w": 3.74, "h": 1.94, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 9.04, "y": 3.44, "w": 3.34, "h": 0.30, "size": 10.2, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "03   Retention & tech (Q3)"},
+      {"type": "line", "x": 9.04, "y": 3.78, "w": 3.34, "color": "DFD7C8", "weight": 0.8},
+      {"type": "text", "x": 9.04, "y": 3.92, "w": 3.34, "h": 1.18, "size": 9.3, "color": "2C3545", "on": "FFFFFF", "bullets": true, "text": "Fix returns & Open Box clarity\nOne login + Minutes inside main app\nBlack 0.35% to 2.0% (~660 cr/yr)\nTrust fixes before new AI spending"},
 
-      {"type": "rect", "x": 9.83, "y": 5.34, "w": 2.75, "h": 1.15, "fill": "F2F3F5", "line": "E2E8F0", "radius": 0.06},
-      {"type": "stat", "x": 9.98, "y": 5.46, "w": 2.45, "value": "2.0%", "label": "Flipkart Black target of 22 cr MAU", "size": 24}
+      {"type": "rect", "x": 0.75, "y": 5.44, "w": 2.75, "h": 1.08, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "stat", "x": 0.90, "y": 5.54, "w": 2.45, "value": "1.46L cr", "label": "FY26 rev (loss Rs 8,468 cr)", "size": 22},
+
+      {"type": "rect", "x": 3.77, "y": 5.44, "w": 2.75, "h": 1.08, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "stat", "x": 3.92, "y": 5.54, "w": 2.45, "value": "+649 cr", "label": "FY28 Base EBITDA (Model 1)", "size": 22},
+
+      {"type": "rect", "x": 6.80, "y": 5.44, "w": 2.75, "h": 1.08, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "stat", "x": 6.95, "y": 5.54, "w": 2.45, "value": "13,708 cr", "label": "FY26 borrowings (2.3x YoY)", "size": 22},
+
+      {"type": "rect", "x": 9.83, "y": 5.44, "w": 2.75, "h": 1.08, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "stat", "x": 9.98, "y": 5.54, "w": 2.45, "value": "2.0%", "label": "Black target (of 22 cr MAU)", "size": 22}
     ]
   },
   {
     "layout": "custom",
     "tone": "light",
-    "kicker": "Context and diagnosis",
-    "title": "Group revenue grew 18% while the core marketplace shrank 19% and debt more than doubled",
+    "kicker": "Act 1 · Problem diagnosis",
+    "title": "Group revenue rose 18%, yet core marketplace sales fell 19% and debt more than doubled",
     "source": "Sources: ICC '27 Pre-Case (pp. 11–13, 22, Figs. 7–8); MCA FY26 filings (consolidated vs. Flipkart Internet standalone).",
-    "notes": "Consolidated headline growth hides deterioration inside Flipkart Internet standalone. Revenue there fell 19% to Rs 16,295 crore while net loss more than tripled to Rs 5,498 crore. With zero fresh equity raised in FY26, borrowings jumped from Rs 5,900 crore to Rs 13,708 crore and finance costs rose 86% to Rs 1,209 crore.",
+    "notes": "Consolidated revenue hides trouble inside Flipkart Internet standalone. Revenue there fell 19% to Rs 16,295 crore while net loss rose from Rs 1,494 crore to Rs 5,498 crore. With zero fresh equity raised in FY26, borrowings jumped 2.3x to Rs 13,708 crore and interest rose 86% to Rs 1,209 crore.",
     "elements": [
-      {"type": "chart", "x": 0.75, "y": 1.98, "w": 7.65, "h": 3.82, "chart": {
-        "type": "column",
-        "categories": ["Borrowings", "Ops cash burn", "Fresh equity", "Finance costs"],
-        "series": [
-          {"name": "FY25 (Rs cr)", "values": [5900, 4086, 2745, 649], "color": "94A3B8"},
-          {"name": "FY26 (Rs cr)", "values": [13708, 6525, 0, 1209], "color": "0B2A6B"}
-        ],
-        "number_format": "#,##0",
-        "labels": true,
-        "legend": true,
-        "max": 18000
-      }},
-      {"type": "card", "x": 8.65, "y": 1.98, "w": 3.93, "h": 3.82, "tab": "FF6A00", "title": "Five linked pressures", "items": [
-        "**A. Core bleed:** Group +18% vs standalone −19%; loss Rs 5,498 cr",
-        "**B. Debt squeeze:** Fresh equity nil; interest +86% to Rs 1,209 cr",
-        "**C. Portfolio drag:** Myntra −Rs 579 cr; Cleartrip NW −Rs 3,066 cr",
-        "**D. Minutes burn:** ~1,200 stores; undisclosed cash burn",
-        "**E. Talent and ESOPs:** 14+ exits; Rs 37,600 cr illiquid pool"
-      ]},
-      {"type": "rect", "x": 0.75, "y": 6.02, "w": 0.08, "h": 0.56, "fill": "2563EB"},
-      {"type": "rect", "x": 0.83, "y": 6.02, "w": 11.75, "h": 0.56, "fill": "F2F3F5"},
-      {"type": "text", "x": 1.02, "y": 6.08, "w": 11.4, "h": 0.44, "valign": "m", "size": 10.5, "bold": true, "color": "0B2A6B", "on": "F2F3F5", "text": "Walmart paused fresh equity and expects EBITDA breakeven before a listing. Next: which businesses earn their capital."}
+      {"type": "rect", "x": 0.75, "y": 1.82, "w": 7.80, "h": 4.02, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "image", "x": 0.85, "y": 1.92, "w": 7.60, "h": 3.82, "path": "charts_embed/slide03_consolidation_illusion.png", "alt": "Dual bar chart comparing FY26 group consolidated versus core standalone YoY changes and showing borrowings rising from Rs 5,900 cr to Rs 13,708 cr while fresh equity fell to Nil", "fit": "contain"},
+
+      {"type": "rect", "x": 8.78, "y": 1.82, "w": 3.80, "h": 4.02, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 8.98, "y": 1.96, "w": 3.40, "h": 0.28, "size": 10.2, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "Five connected pressures"},
+      {"type": "line", "x": 8.98, "y": 2.28, "w": 3.40, "color": "DFD7C8", "weight": 0.8},
+
+      {"type": "text", "x": 8.98, "y": 2.40, "w": 3.40, "h": 0.56, "size": 9.1, "color": "2C3545", "on": "FFFFFF", "text": "**A. Core loss:** Group +18% vs standalone −19%; loss Rs 5,498 cr"},
+      {"type": "text", "x": 8.98, "y": 3.04, "w": 3.40, "h": 0.56, "size": 9.1, "color": "2C3545", "on": "FFFFFF", "text": "**B. Debt jump:** Equity nil; interest +86% to Rs 1,209 cr"},
+      {"type": "text", "x": 8.98, "y": 3.68, "w": 3.40, "h": 0.56, "size": 9.1, "color": "2C3545", "on": "FFFFFF", "text": "**C. Subsidiary drag:** Myntra −579 cr; Cleartrip NW −3,066 cr"},
+      {"type": "text", "x": 8.98, "y": 4.32, "w": 3.40, "h": 0.56, "size": 9.1, "color": "2C3545", "on": "FFFFFF", "text": "**D. Minutes spend:** ~1,200 stores; cash burn undisclosed"},
+      {"type": "text", "x": 8.98, "y": 4.96, "w": 3.40, "h": 0.56, "size": 9.1, "color": "2C3545", "on": "FFFFFF", "text": "**E. Staff & ESOPs:** 14+ exits; Rs 37,600 cr illiquid pool"},
+
+      {"type": "rect", "x": 0.75, "y": 6.02, "w": 11.83, "h": 0.52, "fill": "0B2A6B", "radius": 0.02},
+      {"type": "text", "x": 0.96, "y": 6.08, "w": 11.40, "h": 0.40, "valign": "m", "size": 9.6, "bold": true, "color": "FFFFFF", "on": "0B2A6B", "text": "Key limit: Walmart paused new equity and expects EBITDA breakeven before an IPO. Next: which units earn their capital."}
     ]
   },
   {
     "layout": "custom",
     "tone": "light",
-    "kicker": "Q1 · Portfolio and capital allocation",
-    "title": "Back Core and Ekart, fix Myntra, exit Cleartrip, and prune Tier-2 Minutes stores",
+    "kicker": "Act 2 · Q1 portfolio choices",
+    "title": "Flipkart should back Core and Ekart, fix Myntra, exit Cleartrip, and trim Tier-2 Minutes",
     "source": "Sources: ICC '27 Pre-Case (pp. 14–17, Figs. 9–10); FY26 standalone filings for Myntra, Cleartrip, super.money, Ekart.",
-    "notes": "We scored all six businesses on flywheel fit and standalone economics. Ekart cut its net loss from Rs 1,508 crore to Rs 26 crore and should sell more 3PL outside the group. Cleartrip has negative net worth of Rs 3,066 crore and borrows nearly Rs 4,000 crore a year from Flipkart Internet, so parent funding must stop. On Minutes, Tier-2 stores need 800 orders a day while only 6% of urban households order monthly.",
+    "notes": "We scored all six businesses on five weights: standalone margin 30%, core fit 30%, capex 20%, parent loans 10%, and exit value 10%. Ekart cut its net loss from Rs 1,508 crore to Rs 26 crore. Cleartrip has negative net worth of Rs 3,066 crore and borrowed Rs 3,964 crore from Flipkart Internet in FY26. On Minutes, Tier-2 stores need 800 orders/day while only 6% of households order monthly.",
     "elements": [
-      {"type": "text", "x": 0.75, "y": 1.94, "w": 6.8, "h": 0.26, "size": 9, "bold": true, "color": "475569", "text": "PORTFOLIO TRIAGE MATRIX  (Top: High Flywheel Fit · Right: Stronger Standalone Econ)"},
-      {"type": "card", "x": 0.75, "y": 2.24, "w": 3.3, "h": 1.76, "tab": "FF6A00", "title": "Fix and ring-fence", "items": [
-        "**Core** (Rs 16,295 cr): Pivot fees",
-        "**Myntra** (Rs 5,243 cr): Cut ads",
-        "**Minutes** (~1.2k): Prune Tier 2"
-      ]},
-      {"type": "card", "x": 4.22, "y": 2.24, "w": 3.3, "h": 1.76, "tab": "2563EB", "title": "Scale smart", "items": [
-        "**Ekart** (Rs 13,194 cr; loss Rs 26 cr)",
-        "Grow 3PL beyond 69% parent base"
-      ]},
-      {"type": "card", "x": 0.75, "y": 4.16, "w": 3.3, "h": 1.74, "tab": "C93B3B", "title": "Restructure or exit", "items": [
-        "**super.money**: Payments only",
-        "**Cleartrip**: Partner or divest"
-      ]},
-      {"type": "card", "x": 4.22, "y": 4.16, "w": 3.3, "h": 1.74, "tab": "94A3B8", "title": "Capital gate", "items": [
-        "Free Rs 1,000+ cr/yr burn",
-        "No loan without breakeven plan"
-      ]},
-      {"type": "text", "x": 7.82, "y": 1.94, "w": 4.76, "h": 0.26, "size": 9, "bold": true, "color": "475569", "text": "MINUTES DARK-STORE SNAPSHOT (FIG. 10)"},
-      {"type": "table", "x": 7.82, "y": 2.24, "w": 4.76, "h": 2.82, "table": {
+      {"type": "rect", "x": 0.75, "y": 1.82, "w": 7.10, "h": 3.80, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "image", "x": 0.83, "y": 1.89, "w": 6.94, "h": 3.66, "path": "charts_embed/slide04_portfolio_2x2.png", "alt": "2x2 portfolio matrix plotting all six Flipkart businesses on standalone economics versus fit with core marketplace, with zero overlapping labels and dashed proxy ring for Flipkart Minutes", "fit": "contain"},
+
+      {"type": "rect", "x": 0.75, "y": 5.69, "w": 7.10, "h": 0.44, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 0.88, "y": 5.71, "w": 6.84, "h": 0.40, "valign": "m", "size": 9.0, "color": "0B2A6B", "on": "FFFFFF", "text": "**Weights:** Margin 30% · Core fit 30% · Capex 20% · Parent loans 10% · Exit 10%"},
+
+      {"type": "text", "x": 8.08, "y": 1.82, "w": 4.50, "h": 0.28, "size": 9.4, "bold": true, "color": "0B2A6B", "text": "Minutes dark-store reality (Fig. 10)"},
+      {"type": "table", "x": 8.08, "y": 2.16, "w": 4.50, "h": 2.66, "table": {
         "columns": ["Metric", "Metro", "Tier 2"],
         "rows": [
-          ["Orders/day to break even", "1,300", "800"],
-          ["Daily fixed costs", "Base", "−40%"],
-          ["Picker wages/month", "16–20k", "12–16k"],
-          ["Monthly HH adoption", "34%", "6%"],
-          ["Setup capex / store", "Up to 2.5 cr", "Up to 2.5 cr"]
+          ["Orders/day BEP", "1,300", "800"],
+          ["Daily fixed cost", "Base", "−40%"],
+          ["Picker wages/mo", "16–20k", "12–16k"],
+          ["Monthly adoption", "34%", "6%"],
+          ["Capex / store", "Up to 2.5 cr", "Up to 2.5 cr"]
         ],
-        "widths": [2.2, 1.3, 1.26]
+        "widths": [2.05, 1.25, 1.20]
       }},
-      {"type": "rect", "x": 7.82, "y": 5.20, "w": 4.76, "h": 0.68, "fill": "F2F3F5", "line": "FFCB00", "line_w": 1.2, "radius": 0.06},
-      {"type": "text", "x": 7.98, "y": 5.26, "w": 4.44, "h": 0.56, "valign": "m", "size": 9.5, "bold": true, "color": "0B2A6B", "on": "F2F3F5", "text": "Trade-off: Fewer Tier-2 pins today, lower cash burn (Rs 2.5 cr/store) and denser metros tomorrow."},
-      {"type": "pill", "x": 0.75, "y": 6.10, "text": "Core: Protect", "fill": "0B2A6B", "color": "FFFFFF"},
-      {"type": "pill", "x": 2.38, "y": 6.10, "text": "Ekart: Scale 3PL", "fill": "166534", "color": "FFFFFF"},
-      {"type": "pill", "x": 4.28, "y": 6.10, "text": "Myntra: Fix", "fill": "FFCB00", "color": "0B2A6B"},
-      {"type": "pill", "x": 5.75, "y": 6.10, "text": "Minutes: Prune", "fill": "C2410C", "color": "FFFFFF"},
-      {"type": "pill", "x": 7.62, "y": 6.10, "text": "super.money: Trim", "fill": "B91C1C", "color": "FFFFFF"},
-      {"type": "pill", "x": 9.75, "y": 6.10, "text": "Cleartrip: Exit", "fill": "475569", "color": "FFFFFF"}
+      {"type": "rect", "x": 8.08, "y": 4.94, "w": 4.50, "h": 1.20, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "image", "x": 8.20, "y": 5.06, "w": 0.42, "h": 0.42, "path": "assets/logos/myntra_clean.png", "alt": "Myntra brand logo", "fit": "contain"},
+      {"type": "image", "x": 8.20, "y": 5.58, "w": 0.42, "h": 0.42, "path": "assets/logos/cleartrip_clean.png", "alt": "Cleartrip brand logo", "fit": "contain"},
+      {"type": "text", "x": 8.72, "y": 5.00, "w": 3.74, "h": 0.54, "valign": "m", "size": 9.0, "color": "2C3545", "on": "FFFFFF", "text": "**Myntra:** Ads +10.5% to Rs 2,326 cr"},
+      {"type": "text", "x": 8.72, "y": 5.54, "w": 3.74, "h": 0.54, "valign": "m", "size": 9.0, "color": "2C3545", "on": "FFFFFF", "text": "**Cleartrip:** Rs 3,964 cr parent debt"},
+
+      {"type": "text", "x": 0.75, "y": 6.20, "w": 11.83, "h": 0.38, "valign": "m", "size": 9.0, "bold": true, "color": "0B2A6B", "text": "Calls:  Core: Protect  |  Ekart: Grow 3PL  |  Myntra: Fix  |  Minutes: Slow Tier-2  |  super.money: Cap ads  |  Cleartrip: Exit"}
     ]
-  },
-  {
-    "layout": "chart",
-    "tone": "light",
-    "kicker": "Q1 · Path to breakeven and deleveraging",
-    "title": "Seven operational levers close the Rs 5,891 cr EBITDA gap on an annualised basis",
-    "chart_title": "FY26 derived adjusted EBITDA to target run-rate, Rs crore (consolidated)",
-    "chart": {
-      "type": "waterfall",
-      "categories": ["FY26", "Ads", "Cleartrip", "super.", "Myntra", "Ekart", "Minutes*", "Core", "Target"],
-      "series": [{"name": "EBITDA (Rs cr)", "values": [-5891, 1800, 750, 250, 600, 550, 1100, 950, 109]}],
-      "totals": [0, 8],
-      "number_format": "#,##0",
-      "min": -7200,
-      "max": 1600
-    },
-    "insights": [
-      {"title": "Deleveraging via asset sales", "text": "Replicate Shadowfax (Rs 1,090 cr) and ABG/BlackBuck (Rs 2,500+ cr) sales to pay down Rs 3,500+ cr of debt, saving ~Rs 300–350 cr a year in interest."},
-      {"title": "Timing reality check", "text": "Rohit Bhagat joins late Feb 2027, leaving one month in FY27. These Rs 6,000 cr levers target Q4 FY27–Q1 FY28 run-rate breakeven and full-year profit in FY28."}
-    ],
-    "source": "Sources: ICC '27 Pre-Case (pp. 12–14, Figs. 7–8); MCA FY26 filings; team model. *Minutes burn reduction is an illustrative estimate.",
-    "notes": "Our bridge moves honestly from the FY26 derived adjusted EBITDA loss of Rs 5,891 crore to a positive Rs 109 crore run-rate. Ads growth contributes Rs 1,800 crore assuming 25% growth on Rs 9,597 crore at 75% incremental margin. Crucially, we flag the calendar reality: full-year FY27 profit is unrealistic with a late-February CEO start, so Walmart should hold management to run-rate breakeven exiting FY27 and full-year breakeven in FY28."
   },
   {
     "layout": "custom",
     "tone": "light",
-    "kicker": "Q2 · Seller proposition and fee architecture",
-    "title": "A three-tribe services fee stack replaces lost commissions and rebuilds seller trust",
-    "source": "Sources: ICC '27 Pre-Case (pp. 5–7, 11–12, 20, Fig. 6); Amazon and Meesho FY26 filings; Nov 2026 GST rule.",
-    "notes": "Zero commissions on low-priced goods and fashion are permanent industry pricing. Meesho generates Rs 12,626 crore with zero commissions, and Amazon cut fees on 12.5 crore products. Flipkart's seller revenue mix already flipped toward logistics (59%) and ads (24%). We recommend three tailored seller tribes, reforming the August 2026 delay penalties, transferring the NBFC licence to PhonePe to stay asset-light, and routing through GST-registered 3PL partners.",
+    "kicker": "Act 2 · Q1 profit and debt proof",
+    "title": "Nine gains and two headwinds turn −Rs 5,891 cr FY26 EBITDA into +Rs 649 cr by FY28",
+    "source": "Sources: Model 1 EBITDA Bridge (consolidated); ICC '27 Pre-Case (pp. 12–14, Figs. 7–8); MCA FY26 filings.",
+    "notes": "This waterfall matches our Excel workbook Model 1 exactly. Ads growth adds Rs 4,031 crore over two years at 70% incremental margin. Headwinds: zero-commission annualisation takes Rs 538 crore and the 5% no-ITC GST rule takes Rs 300 crore. Asset sales of Rs 3,500 crore plus cut debt outside EBITDA.",
     "elements": [
-      {"type": "chart", "x": 0.75, "y": 1.98, "w": 6.0, "h": 2.12, "chart": {
-        "type": "stacked_column",
-        "categories": ["FY25 (Rs 28.9k)", "FY26 (Rs 39.4k)"],
-        "series": [
-          {"name": "Marketplace & coll.", "values": [11967, 6719], "color": "FF6A00"},
-          {"name": "Logistics & ship.", "values": [9580, 23059], "color": "0B2A6B"},
-          {"name": "Ads services", "values": [7343, 9597], "color": "FFCB00"}
-        ],
-        "number_format": "#,##0",
-        "labels": true,
-        "legend": "right",
-        "max": 48000
-      }},
-      {"type": "card", "x": 6.95, "y": 1.98, "w": 5.63, "h": 2.12, "tab": "0B2A6B", "title": "Why commission cuts are permanent", "items": [
-        "**Meesho:** 0% commission since 2021; **Rs 12,626 cr** FY26 rev (+34.5%)",
-        "**Amazon India:** 0% on 12.5 cr+ items under Rs 1,000; **20L+ sellers**",
-        "**Flipkart:** Matched <Rs 1,000 (Nov 2025) and all fashion (Jul 2026)"
-      ]},
-      {"type": "table", "x": 0.75, "y": 4.22, "w": 11.83, "h": 1.72, "table": {
-        "columns": ["Seller tribe", "Primary value proposition", "How Flipkart earns", "Key trust fix"],
+      {"type": "rect", "x": 0.75, "y": 1.80, "w": 11.83, "h": 2.94, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "image", "x": 0.85, "y": 1.85, "w": 11.63, "h": 2.84, "path": "charts_embed/slide05_ebitda_bridge.png", "alt": "FY26 to FY28 Base Scenario Adjusted EBITDA waterfall bridge synced to Model1_EBITDA_Bridge.xlsx from negative Rs 5,891 cr to positive Rs 649 cr", "fit": "contain"},
+
+      {"type": "rect", "x": 0.75, "y": 4.86, "w": 5.80, "h": 1.72, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "image", "x": 0.83, "y": 4.92, "w": 5.64, "h": 1.60, "path": "charts_embed/slide05_scenarios.png", "alt": "Bar chart comparing Model 1 EBITDA scenarios: FY26 actual -5,891 cr, Q4 FY27 base exit -3,089 cr, FY28 conservative -4,115 cr, FY28 base +649 cr, FY28 aggressive +6,039 cr", "fit": "contain"},
+
+      {"type": "rect", "x": 6.78, "y": 4.86, "w": 5.80, "h": 1.72, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 6.96, "y": 4.98, "w": 5.44, "h": 0.28, "size": 9.6, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "Debt paydown and timing note"},
+      {"type": "line", "x": 6.96, "y": 5.28, "w": 5.44, "color": "DFD7C8", "weight": 0.8},
+      {"type": "text", "x": 6.96, "y": 5.38, "w": 5.44, "h": 1.08, "size": 9.0, "color": "2C3545", "on": "FFFFFF", "bullets": true, "text": "**Cash exits:** Shadowfax (Rs 1,090 cr) + ABG/BlackBuck (Rs 2,500+ cr) cut Rs 13,708 cr debt.\n**Interest saved:** ~Rs 300–350 cr/yr after paydown.\n**Timing:** CEO starts late Feb 2027, so FY27 full-year profit is unlikely."}
+    ]
+  },
+  {
+    "layout": "custom",
+    "tone": "light",
+    "kicker": "Act 3 · Q2 seller reset",
+    "title": "Because zero commissions are here to stay, three seller groups must replace fees with services",
+    "source": "Sources: ICC '27 Pre-Case (pp. 5–7, 11–12, 20, Fig. 6); Amazon India & Meesho FY26 filings; Nov 1, 2026 GST rule.",
+    "notes": "Meesho earns Rs 12,626 crore with zero commission, 26.4 crore annual users, and 9.6 lakh active sellers. Amazon Seller Services alone earns Rs 34,967 crore at a Rs 390 crore loss. Flipkart already shifted seller revenue toward logistics (59%) and ads (24%). We finish that move with three seller groups and GST-registered 3PL routing.",
+    "elements": [
+      {"type": "rect", "x": 0.75, "y": 1.80, "w": 5.65, "h": 2.42, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "image", "x": 0.83, "y": 1.86, "w": 5.49, "h": 2.30, "path": "charts_embed/slide06_revenue_mix.png", "alt": "Stacked column chart showing Flipkart seller revenue shifting from FY25 Rs 28,890 cr to FY26 Rs 39,375 cr as marketplace fees dropped 41% to 17% and logistics rose 33% to 59%", "fit": "contain"},
+
+      {"type": "rect", "x": 6.60, "y": 1.80, "w": 5.98, "h": 2.42, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "image", "x": 6.68, "y": 1.86, "w": 5.82, "h": 2.30, "path": "charts_embed/slide06_competitors.png", "alt": "Dual bar chart comparing FY26 revenue and net loss for Amazon India combined verticals, Flipkart Internet standalone, and Meesho consolidated", "fit": "contain"},
+
+      {"type": "table", "x": 0.75, "y": 4.36, "w": 11.83, "h": 1.56, "table": {
+        "columns": ["Seller group", "What we offer", "How we earn", "Seller fix"],
         "rows": [
-          ["1. Large brands", "Super JIT + Brand Assure (11k+ owners)", "Fulfilment, JIT shipping, premium ads", "Data dashboards and counterfeit control"],
-          ["2. Small sellers (SMBs)", "Growth Capital via partner banks", "Ads, simplified fixed fee, catalogue tools", "Reform Aug 2026 flat delay penalties"],
-          ["3. Value / Tier 2+", "Shopsy 0% commission demand funnel", "Bulk low-cost shipping, ad boosts", "Hindi onboarding and clear fee slabs"]
+          ["1. Large brands", "Super JIT + Brand Assure (11k+)", "Fulfilment, JIT, ads", "Anti-fake & demand data"],
+          ["2. Small SMBs", "Partner-bank working capital", "Ads, fixed fee, tools", "Fix Aug 2026 delay fines"],
+          ["3. Tier 2+ value", "Shopsy 0% comm (9.6L peer)", "Bulk shipping, boosts", "Hindi UX & clear slabs"]
         ],
-        "widths": [2.2, 3.3, 3.3, 3.03]
+        "widths": [2.2, 3.3, 3.2, 3.13]
       }},
-      {"type": "rect", "x": 0.75, "y": 6.08, "w": 5.8, "h": 0.50, "fill": "F2F3F5", "line": "2563EB", "line_w": 1.0, "radius": 0.05},
-      {"type": "text", "x": 0.90, "y": 6.13, "w": 5.5, "h": 0.40, "valign": "m", "size": 9, "bold": true, "color": "0B2A6B", "on": "F2F3F5", "text": "Credit call: Transfer NBFC licence to PhonePe (asset-light, less capex)."},
-      {"type": "rect", "x": 6.78, "y": 6.08, "w": 5.8, "h": 0.50, "fill": "F2F3F5", "line": "FF6A00", "line_w": 1.0, "radius": 0.05},
-      {"type": "text", "x": 6.93, "y": 6.13, "w": 5.5, "h": 0.40, "valign": "m", "size": 9, "bold": true, "color": "0B2A6B", "on": "F2F3F5", "text": "GST fix: Route via GST-registered 3PL to cut 5% no-ITC delivery drag."}
+
+      {"type": "rect", "x": 0.75, "y": 6.04, "w": 5.76, "h": 0.52, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 0.90, "y": 6.07, "w": 5.46, "h": 0.46, "valign": "m", "size": 9.0, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "Credit: Move NBFC licence to PhonePe (asset-light)."},
+      {"type": "rect", "x": 6.82, "y": 6.04, "w": 5.76, "h": 0.52, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 6.97, "y": 6.07, "w": 5.46, "h": 0.46, "valign": "m", "size": 9.0, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "GST: Use GST-registered 3PL for 5% no-ITC rule."}
     ]
   },
   {
     "layout": "custom",
     "tone": "light",
-    "kicker": "Q2 · Per-order economics and balance metrics",
-    "title": "Services-led fees lift contribution by Rs 23 to Rs 77 per order while protecting sellers",
-    "source": "Sources: Illustrative team model using ICC '27 Pre-Case fee ranges (pp. 5–6) and Nov 1, 2026 GST rules.",
-    "notes": "Question 2 asks us to balance Flipkart's economics with seller earnings using clear assumptions. On a Rs 1,500 home order, cutting commission from 10% to 5% and replacing it with 3% ads plus lower returns raises Flipkart's contribution from Rs 85 to Rs 108 while seller gross take-home rises Rs 10. On a zero-commission Rs 600 fashion order, bulk logistics, modest ad boosts, UPI nudges, and fewer returns swing contribution from negative Rs 57 to positive Rs 20.",
+    "kicker": "Act 3 · Q2 unit economics proof",
+    "title": "Service-led fees raise order contribution by Rs 23 to Rs 77 while protecting seller earnings",
+    "source": "Sources: Team model based on ICC '27 Pre-Case fee ranges (pp. 5–6) and Nov 1, 2026 GST rules.",
+    "notes": "On a Rs 1,500 home order, cutting commission from 10% to 5% and replacing it with 3% ads plus fewer returns lifts Flipkart contribution from Rs 85 to Rs 108 while seller take-home rises Rs 10. On a zero-commission Rs 600 fashion order, platform take rises Rs 24, yet lower return costs (Rs 40 down to Rs 24) and faster UPI payouts keep sellers ahead.",
     "elements": [
-      {"type": "text", "x": 0.75, "y": 1.92, "w": 5.75, "h": 0.26, "size": 9.5, "bold": true, "color": "0B2A6B", "text": "Rs 1,500 Home / Kitchen order (+Rs 23/order contribution)"},
-      {"type": "chart", "x": 0.75, "y": 2.20, "w": 5.75, "h": 2.48, "chart": {
-        "type": "column",
-        "categories": ["Platform take", "Direct cost", "Contribution"],
-        "series": [
-          {"name": "Old (Rs/order)", "values": [260, 175, 85], "color": "94A3B8"},
-          {"name": "Proposed (Rs/order)", "values": [250, 142, 108], "color": "0B2A6B"}
-        ],
-        "number_format": "#,##0",
-        "labels": true,
-        "legend": true,
-        "max": 340
-      }},
-      {"type": "text", "x": 6.83, "y": 1.92, "w": 5.75, "h": 0.26, "size": 9.5, "bold": true, "color": "0B2A6B", "text": "Rs 600 Fashion / Value order (+Rs 77/order swing)"},
-      {"type": "chart", "x": 6.83, "y": 2.20, "w": 5.75, "h": 2.48, "chart": {
-        "type": "column",
-        "categories": ["Platform take", "Direct cost", "Contribution"],
-        "series": [
-          {"name": "Old 0% comm", "values": [82, 139, -57], "color": "FF6A00"},
-          {"name": "Proposed 3-tribe", "values": [106, 86, 20], "color": "2563EB"}
-        ],
-        "number_format": "#,##0",
-        "labels": true,
-        "legend": true,
-        "min": -95,
-        "max": 185
-      }},
-      {"type": "card", "x": 0.75, "y": 4.86, "w": 5.75, "h": 1.72, "tab": "0B2A6B", "title": "Explicit model assumptions", "items": [
-        "**Rs 1,500:** Comm 10%→5%, ads 3%, credit Rs 15, returns Rs 35→25",
-        "**Rs 600:** 0% comm, ship Rs 52, ads Rs 22, returns Rs 40→24",
-        "**GST:** Registered 3PL cuts 5% no-ITC drag (Rs 3/order)"
-      ]},
-      {"type": "card", "x": 6.83, "y": 4.82, "w": 5.75, "h": 1.78, "tab": "FFCB00", "title": "Balanced scorecard KPIs", "items": [
-        "**Balance:** Seller earnings growth >= Flipkart take growth",
-        "Track ad rev/seller, margin/order, repeat share, NPS",
-        "Publish tier-wise fee predictability every quarter"
-      ]}
+      {"type": "rect", "x": 0.75, "y": 1.82, "w": 11.83, "h": 3.04, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "image", "x": 0.85, "y": 1.88, "w": 11.63, "h": 2.92, "path": "charts_embed/slide07_unit_economics.png", "alt": "Side-by-side grouped bar charts for Rs 1,500 Home/Kitchen order (+Rs 85 to +Rs 108 contribution) and Rs 600 Fashion/Value order (-Rs 57 to +Rs 20 contribution)", "fit": "contain"},
+
+      {"type": "rect", "x": 0.75, "y": 5.02, "w": 5.76, "h": 1.54, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 0.94, "y": 5.14, "w": 5.38, "h": 0.28, "size": 9.8, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "Model assumptions (before seller COGS)"},
+      {"type": "line", "x": 0.94, "y": 5.44, "w": 5.38, "color": "DFD7C8", "weight": 0.8},
+      {"type": "text", "x": 0.94, "y": 5.54, "w": 5.38, "h": 0.92, "size": 9.0, "color": "2C3545", "on": "FFFFFF", "bullets": true, "text": "**Rs 1,500:** Comm 10%→5%, ads 3%, credit Rs 15, returns Rs 35→25\n**Rs 600:** 0% comm, ship Rs 52, ads Rs 22, returns Rs 40→24\n**Seller net (Rs 600):** Fewer returns + fast UPI offsets +Rs 24 fee"},
+
+      {"type": "rect", "x": 6.82, "y": 5.02, "w": 5.76, "h": 1.54, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 7.01, "y": 5.14, "w": 5.38, "h": 0.28, "size": 9.8, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "Metrics to track quarterly"},
+      {"type": "line", "x": 7.01, "y": 5.44, "w": 5.38, "color": "DFD7C8", "weight": 0.8},
+      {"type": "text", "x": 7.01, "y": 5.54, "w": 5.38, "h": 0.92, "size": 9.0, "color": "2C3545", "on": "FFFFFF", "bullets": true, "text": "**Rule:** Median seller earnings growth >= FK take growth\nTrack ad revenue/seller, margin/order, repeat share, NPS\nPublish fee predictability scores by seller group"}
     ]
   },
   {
     "layout": "custom",
     "tone": "light",
-    "kicker": "Q3 · Customer retention and technology strategy",
-    "title": "With Day-30 retention down 41%, low-cost trust fixes beat ad spend and early AI bets",
-    "source": "Sources: AppsFlyer 2026 (Pre-Case Fig. 4, p. 8); Bain e-retail report (2026); Pre-Case pp. 7–8, 17–18.",
-    "notes": "Indian shopping apps raised acquisition spend 10% while cutting retargeting 42%, and Day-30 retention dropped 41%. Flipkart Black has only 7.6 lakh members on 22 crore monthly active users, roughly 0.35%. Fixing returns clarity, unifying login across Flipkart, Myntra, Minutes, and super.money, and pushing Black to 2% penetration creates about Rs 660 crore in high-margin recurring revenue before heavy AI spending.",
+    "kicker": "Act 4 · Q3 retention and technology",
+    "title": "Day-30 retention fell 41%, so low-cost trust fixes and Flipkart Black must come before new AI",
+    "source": "Sources: AppsFlyer 2026 (Pre-Case Fig. 4, p. 8); NPCI & super.money FY26 filings (Entrackr); Pre-Case pp. 7–8, 17–18.",
+    "notes": "Shopping apps spent 10% more to win users while cutting retargeting 42%, and Day-30 retention fell 41%. Flipkart Black sits at 7.6 lakh members on 22 crore MAU (0.35%, ~Rs 114 cr/yr). Reaching 2.0% adds ~Rs 546 cr/yr. super.money spent Rs 341 crore on marketing to earn Rs 292 crore (405.1M UPI txns in Sept), so cap its ad spend.",
     "elements": [
-      {"type": "chart", "x": 0.75, "y": 1.98, "w": 5.75, "h": 2.28, "chart": {
-        "type": "bar",
-        "categories": ["Day-30 retention", "Retargeting spend", "New-user spend"],
-        "series": [{"name": "Q4 '25 to Q2 '26 (%)", "values": [-41, -42, 10], "color": "2563EB"}],
-        "number_format": "+0;-0;0\"%\"",
-        "labels": true,
-        "legend": false,
-        "min": -62,
-        "max": 28
-      }},
-      {"type": "rect", "x": 0.75, "y": 4.40, "w": 5.75, "h": 1.48, "fill": "F2F3F5", "line": "E2E8F0", "radius": 0.08},
-      {"type": "text", "x": 0.95, "y": 4.50, "w": 5.35, "h": 0.30, "size": 10, "bold": true, "color": "0B2A6B", "on": "F2F3F5", "text": "Ecosystem spine: One ID, One Cart, Flipkart Black"},
-      {"type": "pill", "x": 0.95, "y": 4.92, "text": "Flipkart", "fill": "0B2A6B", "color": "FFFFFF"},
-      {"type": "pill", "x": 2.35, "y": 4.92, "text": "Myntra", "fill": "2563EB", "color": "FFFFFF"},
-      {"type": "pill", "x": 3.68, "y": 4.92, "text": "Minutes", "fill": "C2410C", "color": "FFFFFF"},
-      {"type": "pill", "x": 5.00, "y": 4.92, "text": "super.money", "fill": "FFCB00", "color": "0B2A6B"},
-      {"type": "text", "x": 0.95, "y": 5.38, "w": 5.35, "h": 0.38, "size": 9, "color": "1E293B", "on": "F2F3F5", "text": "Black: **0.35%** (7.6L) → **2.0%** (~44L) = **~Rs 660 cr ARR** at Rs 1,499/yr."},
-      {"type": "card", "x": 6.83, "y": 1.9, "w": 5.75, "h": 1.9, "tab": "2563EB", "title": "Phase 1 · 0–6 months (low cost, trust first)", "items": [
-        "Clear return/refund UX and automated pickup tracking",
-        "Upfront Open Box rules to lower post-delivery disputes",
-        "Unified login + cross-sell; fold Minutes into core app"
-      ]},
-      {"type": "card", "x": 6.83, "y": 3.98, "w": 5.75, "h": 1.9, "tab": "FF6A00", "title": "Phase 2 · 6–18 months (ROI-gated AI bets)", "items": [
-        "Hindi and regional voice search for Tier 2+ buyers",
-        "Flippi / SLAP focused on conversion, not chat novelty",
-        "Shopsy gamification and creator drops for Gen Z"
-      ]},
-      {"type": "rect", "x": 0.75, "y": 6.08, "w": 11.83, "h": 0.50, "fill": "F2F3F5", "radius": 0.05},
-      {"type": "text", "x": 0.92, "y": 6.13, "w": 11.5, "h": 0.40, "valign": "m", "size": 9, "color": "1E293B", "on": "F2F3F5", "text": "**Segments:** Gen Z (40–45%): Shopsy gamified  |  Tier 2+ (~65% new): voice + UPI trust  |  Premium (63–64% phones): Black + warranty.  **Trade-offs:** Cash discipline vs AI; bundling vs CCI optics."}
+      {"type": "rect", "x": 0.75, "y": 1.80, "w": 5.75, "h": 2.18, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "image", "x": 0.85, "y": 1.85, "w": 5.55, "h": 2.08, "path": "charts_embed/slide08_retention_appsflyer.png", "alt": "Horizontal bar chart of India shopping apps Q4 2025 to Q2 2026 showing new-user spend +10%, retargeting spend -42%, and Day-30 retention -41%", "fit": "contain"},
+
+      {"type": "rect", "x": 0.75, "y": 4.10, "w": 5.75, "h": 1.82, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "image", "x": 0.85, "y": 4.16, "w": 5.55, "h": 1.70, "path": "charts_embed/slide08_black_upside.png", "alt": "Bar chart showing Flipkart Black annualised subscription revenue rising from Rs 114 cr at 0.35% penetration to Rs 330 cr at 1.0% and Rs 660 cr at 2.0% on 22 cr MAU", "fit": "contain"},
+
+      {"type": "rect", "x": 6.82, "y": 1.80, "w": 5.76, "h": 1.98, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 7.02, "y": 1.94, "w": 5.36, "h": 0.30, "size": 9.8, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "Phase 1 · 0–6 mo (trust & in-stock rates)"},
+      {"type": "line", "x": 7.02, "y": 2.26, "w": 5.36, "color": "DFD7C8", "weight": 0.8},
+      {"type": "text", "x": 7.02, "y": 2.38, "w": 5.36, "h": 1.24, "size": 9.0, "color": "2C3545", "on": "FFFFFF", "bullets": true, "text": "Fix return/refund UX & live pickup tracking\nClear Open Box rules to lower disputes\nOne login + put Minutes inside main app\nSuper JIT + metro dark stores cut stockouts"},
+
+      {"type": "rect", "x": 6.82, "y": 3.94, "w": 5.76, "h": 1.98, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 7.02, "y": 4.08, "w": 5.36, "h": 0.30, "size": 9.8, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "Phase 2 · 6–18 mo (AI only after proof)"},
+      {"type": "line", "x": 7.02, "y": 4.40, "w": 5.36, "color": "DFD7C8", "weight": 0.8},
+      {"type": "text", "x": 7.02, "y": 4.52, "w": 5.36, "h": 1.24, "size": 9.0, "color": "2C3545", "on": "FFFFFF", "bullets": true, "text": "Hindi/regional voice search for Tier 2+\nFlippi / SLAP judged on sales, not chat\nShopsy drops & deals for Gen Z\nDemand forecasts on fast-moving SKUs"},
+
+      {"type": "rect", "x": 0.75, "y": 6.04, "w": 11.83, "h": 0.52, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 0.92, "y": 6.07, "w": 11.50, "h": 0.46, "valign": "m", "size": 9.0, "color": "2C3545", "on": "FFFFFF", "text": "**Targets:** Black **2.0%** (~660 cr/yr) · Day-30 **+10 pp** · Attach **2.5x**  |  **super.money:** Rs 341 cr mktg on Rs 292 cr rev (405M UPI txns/mo)"}
     ]
   },
   {
     "layout": "custom",
     "tone": "light",
-    "kicker": "Implementation, governance and risks",
-    "title": "A 100-day plan for Rohit Bhagat de-risks ESOPs and disputes for a 2028 IPO",
+    "kicker": "Act 5 · Execution and risks",
+    "title": "A 100-day plan for Rohit Bhagat clears ESOP, tax, and governance risks before a 2028 IPO",
     "source": "Sources: ICC '27 Pre-Case (pp. 18–21, Fig. 11); LiveLaw, Taxscan, Inc42 and Outlook Business (2026).",
-    "notes": "Because the CEO transition happens in late February 2027, execution needs tight 30-60-90 day sequencing. Early moves lock consolidated reporting, freeze Cleartrip loans, and open a fair liquidity window for former employees holding nearly half of the Rs 37,600 crore ESOP pool. Closing the EBITDA and governance gaps bridges the 20–47% valuation gap between analyst estimates and reported IPO ambitions.",
+    "notes": "With Rohit Bhagat joining in late February 2027, execution needs clear 30-60-90 day owners. Freezing Cleartrip loans, closing non-core stake sales, and setting staggered ESOP buybacks for former staff closes the gap between analyst estimates and IPO goals.",
     "elements": [
-      {"type": "card", "x": 0.75, "y": 1.9, "w": 3.74, "h": 1.85, "tab": "2563EB", "title": "01 · Days 1–30: Stabilise", "items": [
-        "Lock consolidated unit P&L",
-        "Freeze CT loans & Tier-2 adds",
-        "File NBFC shift; ESOP plan"
-      ]},
-      {"type": "card", "x": 4.79, "y": 1.9, "w": 3.74, "h": 1.85, "tab": "FFCB00", "title": "02 · Days 31–60: Pivot", "items": [
-        "Roll out 3-tribe fees & fines",
-        "Shift to GST-registered 3PL",
-        "Ship returns & One-ID fixes"
-      ]},
-      {"type": "card", "x": 8.84, "y": 1.9, "w": 3.74, "h": 1.85, "tab": "FF6A00", "title": "03 · Days 61–90: Scale", "items": [
-        "Audit Minutes prune results",
-        "Close Rs 3,500+ cr stake sales",
-        "Start DRHP audit & Q4 gate"
-      ]},
-      {"type": "table", "x": 0.75, "y": 3.92, "w": 7.55, "h": 2.60, "table": {
-        "columns": ["Risk", "Exposure", "Mitigation"],
+      {"type": "rect", "x": 0.75, "y": 1.82, "w": 3.74, "h": 1.80, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 0.95, "y": 1.96, "w": 3.34, "h": 0.30, "size": 9.8, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "Days 1–30 · Stop the bleed"},
+      {"type": "line", "x": 0.95, "y": 2.28, "w": 3.34, "color": "DFD7C8", "weight": 0.8},
+      {"type": "text", "x": 0.95, "y": 2.40, "w": 3.34, "h": 1.12, "size": 9.0, "color": "2C3545", "on": "FFFFFF", "bullets": true, "text": "Lock consolidated unit P&L\nFreeze CT loans & Tier-2 adds\nFile NBFC shift; ESOP policy"},
+
+      {"type": "rect", "x": 4.79, "y": 1.82, "w": 3.74, "h": 1.80, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 4.99, "y": 1.96, "w": 3.34, "h": 0.30, "size": 9.8, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "Days 31–60 · Reset terms"},
+      {"type": "line", "x": 4.99, "y": 2.28, "w": 3.34, "color": "DFD7C8", "weight": 0.8},
+      {"type": "text", "x": 4.99, "y": 2.40, "w": 3.34, "h": 1.12, "size": 9.0, "color": "2C3545", "on": "FFFFFF", "bullets": true, "text": "Roll out 3-group fees & fines\nShift to GST-registered 3PL\nShip returns & one-login fixes"},
+
+      {"type": "rect", "x": 8.84, "y": 1.82, "w": 3.74, "h": 1.80, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 9.04, "y": 1.96, "w": 3.34, "h": 0.30, "size": 9.8, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "Days 61–90 · Scale winners"},
+      {"type": "line", "x": 9.04, "y": 2.28, "w": 3.34, "color": "DFD7C8", "weight": 0.8},
+      {"type": "text", "x": 9.04, "y": 2.40, "w": 3.34, "h": 1.12, "size": 9.0, "color": "2C3545", "on": "FFFFFF", "bullets": true, "text": "Review Minutes store cuts\nClose Rs 3,500+ cr stake sales\nStart DRHP audit & Q4 gate"},
+
+      {"type": "table", "x": 0.75, "y": 3.84, "w": 7.55, "h": 2.66, "table": {
+        "columns": ["Risk", "Exposure", "What we do"],
         "rows": [
           ["GST delivery", "Rs 1.5–2k cr", "GST-reg 3PL + tax reserve"],
           ["ESOP overhang", "Rs 37.6k cr pool", "Staggered buyback + OFS"],
           ["CCPA / probe", "Rs 5L; 150 cr", "BIS gate + external audit"],
           ["Gig strikes", "Dec 2025", "Payout floor + safe SLAs"],
-          ["CCI optics", "33-seller claim", "Neutral published fee rules"]
+          ["CCI optics", "33-seller claim", "Public, equal fee rules"]
         ],
         "widths": [1.85, 2.1, 3.6]
       }},
-      {"type": "chart", "x": 8.58, "y": 3.92, "w": 4.0, "h": 2.60, "chart": {
+
+      {"type": "rect", "x": 8.58, "y": 3.84, "w": 4.0, "h": 2.66, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 8.76, "y": 3.90, "w": 3.64, "h": 0.36, "valign": "m", "size": 9.0, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "VALUATION (RS LAKH CR)"},
+      {"type": "chart", "x": 8.64, "y": 4.26, "w": 3.88, "h": 2.18, "chart": {
         "type": "bar",
         "categories": ["Analyst\nmid", "May '24\nround", "Jul '26\nESOP", "IPO\ntarget"],
         "series": [{"name": "Valuation (Rs L cr)", "values": [2.58, 3.01, 3.59, 4.70], "color": "0B2A6B"}],
@@ -317,91 +270,91 @@
   {
     "layout": "custom",
     "tone": "light",
-    "kicker": "Day-1 decisions requested from the board",
-    "title": "Let's build Flipkart's next chapter",
-    "source": "Team: Prithibe · Shagnik · Srijit · Ashraful · Ipsita  |  ICC '27 Round 1  |  December 2026",
-    "notes": "Thank you for your time. We ask the Board for three concrete Day-1 approvals so the incoming leadership team hits the ground running in February 2027. We welcome your questions.",
+    "kicker": "Board decision · Closing",
+    "title": "Three Day-1 board approvals set the FY28 profit plan in motion",
+    "source": "The Mavericks  ·  Prithibe · Shagnik · Srijit · Ashraful · Ipsita",
+    "notes": "Thank you for your time. Approving these three items on Day 1 gives the new CEO a clear mandate, protects cash, and keeps the 2028 IPO realistic. We welcome your questions.",
     "elements": [
-      {"type": "rect", "x": 0.0, "y": 7.36, "w": 4.44, "h": 0.14, "fill": "2563EB"},
-      {"type": "rect", "x": 4.44, "y": 7.36, "w": 4.45, "h": 0.14, "fill": "FFCB00"},
-      {"type": "rect", "x": 8.89, "y": 7.36, "w": 4.44, "h": 0.14, "fill": "FF6A00"},
+      {"type": "rect", "x": 0.75, "y": 2.02, "w": 11.83, "h": 1.06, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 1.02, "y": 2.26, "w": 0.56, "h": 0.56, "valign": "m", "size": 18, "bold": true, "font": "Georgia", "color": "2563EB", "on": "FFFFFF", "text": "01"},
+      {"type": "text", "x": 1.72, "y": 2.17, "w": 10.5, "h": 0.36, "size": 13.5, "bold": true, "font": "Georgia", "color": "0B2A6B", "on": "FFFFFF", "text": "Stop funding cash drains and sell non-core stakes"},
+      {"type": "text", "x": 1.72, "y": 2.56, "w": 10.5, "h": 0.38, "size": 9.8, "color": "2C3545", "on": "FFFFFF", "text": "Freeze Cleartrip parent loans, cap super.money ads, pause Tier-2 Minutes stores, and sell Rs 3,500+ cr of non-core stakes."},
 
-      {"type": "rect", "x": 0.75, "y": 2.10, "w": 11.83, "h": 1.05, "fill": "F2F3F5", "radius": 0.08},
-      {"type": "badge", "x": 1.00, "y": 2.38, "w": 0.52, "text": "01", "fill": "2563EB", "color": "FFFFFF"},
-      {"type": "text", "x": 1.78, "y": 2.25, "w": 10.5, "h": 0.36, "size": 14, "bold": true, "color": "0B2A6B", "on": "F2F3F5", "text": "Approve portfolio ring-fencing and asset sales"},
-      {"type": "text", "x": 1.78, "y": 2.63, "w": 10.5, "h": 0.38, "size": 10.5, "color": "334155", "on": "F2F3F5", "text": "Freeze Cleartrip parent loans, cap super.money marketing, pause Tier-2 Minutes stores, and monetise Rs 3,500+ cr of non-core stakes."},
+      {"type": "rect", "x": 0.75, "y": 3.34, "w": 11.83, "h": 1.06, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 1.02, "y": 3.58, "w": 0.56, "h": 0.56, "valign": "m", "size": 18, "bold": true, "font": "Georgia", "color": "D95300", "on": "FFFFFF", "text": "02"},
+      {"type": "text", "x": 1.72, "y": 3.49, "w": 10.5, "h": 0.36, "size": 13.5, "bold": true, "font": "Georgia", "color": "0B2A6B", "on": "FFFFFF", "text": "Approve the three-group seller and GST reset"},
+      {"type": "text", "x": 1.72, "y": 3.88, "w": 10.5, "h": 0.38, "size": 9.8, "color": "2C3545", "on": "FFFFFF", "text": "Shift earnings to ads, logistics, and services; fix Aug 2026 delay fines; move NBFC licence to PhonePe; use GST-registered 3PL."},
 
-      {"type": "rect", "x": 0.75, "y": 3.40, "w": 11.83, "h": 1.05, "fill": "F2F3F5", "radius": 0.08},
-      {"type": "badge", "x": 1.00, "y": 3.68, "w": 0.52, "text": "02", "fill": "FFCB00", "color": "0B2A6B"},
-      {"type": "text", "x": 1.78, "y": 3.55, "w": 10.5, "h": 0.36, "size": 14, "bold": true, "color": "0B2A6B", "on": "F2F3F5", "text": "Approve the three-tribe seller and GST reset"},
-      {"type": "text", "x": 1.78, "y": 3.93, "w": 10.5, "h": 0.38, "size": 10.5, "color": "334155", "on": "F2F3F5", "text": "Shift monetisation to ads, logistics, and services; reform Aug 2026 penalties; transfer NBFC licence to PhonePe; route via GST-registered 3PL."},
+      {"type": "rect", "x": 0.75, "y": 4.66, "w": 11.83, "h": 1.06, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 1.02, "y": 4.90, "w": 0.56, "h": 0.56, "valign": "m", "size": 18, "bold": true, "font": "Georgia", "color": "166534", "on": "FFFFFF", "text": "03"},
+      {"type": "text", "x": 1.72, "y": 4.81, "w": 10.5, "h": 0.36, "size": 13.5, "bold": true, "font": "Georgia", "color": "0B2A6B", "on": "FFFFFF", "text": "Fund retention fixes and ESOP liquidity first"},
+      {"type": "text", "x": 1.72, "y": 5.20, "w": 10.5, "h": 0.38, "size": 9.8, "color": "2C3545", "on": "FFFFFF", "text": "Back Phase 1 returns, one-login, and Flipkart Black before new AI projects; open staggered buybacks for former employees."},
 
-      {"type": "rect", "x": 0.75, "y": 4.70, "w": 11.83, "h": 1.05, "fill": "F2F3F5", "radius": 0.08},
-      {"type": "badge", "x": 1.00, "y": 4.98, "w": 0.52, "text": "03", "fill": "C2410C", "color": "FFFFFF"},
-      {"type": "text", "x": 1.78, "y": 4.85, "w": 10.5, "h": 0.36, "size": 14, "bold": true, "color": "0B2A6B", "on": "F2F3F5", "text": "Approve retention-first tech and ESOP liquidity"},
-      {"type": "text", "x": 1.78, "y": 5.23, "w": 10.5, "h": 0.38, "size": 10.5, "color": "334155", "on": "F2F3F5", "text": "Fund Phase 1 returns, One-ID, and Flipkart Black integration before new AI bets; open staggered liquidity for former employees."},
-
-      {"type": "text", "x": 0.75, "y": 6.12, "w": 11.83, "h": 0.45, "size": 15, "bold": true, "color": "0B2A6B", "text": "Thank you. We welcome your questions."}
+      {"type": "text", "x": 0.75, "y": 6.08, "w": 11.83, "h": 0.44, "size": 14.5, "bold": true, "font": "Georgia", "color": "0B2A6B", "text": "Thank you. Team The Mavericks welcomes your questions."}
     ]
   },
   {
-    "layout": "table",
-    "tone": "alt",
+    "layout": "custom",
+    "tone": "light",
     "kicker": "Appendix A1 · Entity reconciliation",
     "title": "Consolidated and standalone FY25–FY26 figures reconciled by entity",
-    "columns": ["Entity / line item", "Scope", "FY25 (Rs cr)", "FY26 (Rs cr)", "YoY change"],
-    "rows": [
-      ["Flipkart Group revenue", "Consolidated", "1,23,451", "1,45,880", "+18.2%"],
-      ["Flipkart Group net loss", "Consolidated", "−8,646", "−8,468", "−2.1%"],
-      ["Derived adj. EBITDA loss", "Consolidated", "−7,504", "−5,891", "−21.5%"],
-      ["Flipkart Internet revenue", "Standalone", "20,493", "16,295", "−19%"],
-      ["Flipkart Internet net loss", "Standalone", "−1,494", "−5,498", ">3x"],
-      ["Myntra revenue / net", "Standalone", "6,064 / +549", "5,243 / −579", "−13.5% rev"],
-      ["Cleartrip revenue / net", "Standalone", "164 / −628", "198 / −805", "+20.8% rev"],
-      ["super.money rev / net", "Standalone", "89 / −148", "292 / −264", "+228% rev"],
-      ["Ekart revenue / net", "Standalone", "13,779 / −1,508", "13,194 / −26", "Loss −98%"]
-    ],
-    "widths": [2.9, 1.5, 1.7, 1.7, 1.4],
-    "source": "Sources: ICC '27 Pre-Case (pp. 3–4, 11–15, Fig. 9); MCA FY25–FY26 filings compiled by Entrackr, Inc42, VieStories.",
-    "notes": "Keep this slide in the appendix for tough judge questions on consolidated versus standalone reporting. Myntra's FY25 profit included a deferred tax credit; EBITDA loss actually narrowed from Rs 536 crore to Rs 435 crore."
+    "source": "Sources: ICC '27 Pre-Case (pp. 3–4, 11–15, Fig. 9); MCA FY25–FY26 filings via Entrackr, Inc42, VieStories.",
+    "notes": "Separates consolidated group totals from standalone entities. Myntra FY25 profit included a deferred tax credit; EBITDA loss narrowed from Rs 536 crore to Rs 435 crore.",
+    "elements": [
+      {"type": "table", "x": 0.75, "y": 1.80, "w": 11.83, "h": 2.58, "table": {
+        "columns": ["Entity / line item", "Scope", "FY25 (Rs cr)", "FY26 (Rs cr)", "YoY change"],
+        "rows": [
+          ["Flipkart Group revenue / net", "Consolidated", "1,23,451 / −8,646", "1,45,880 / −8,468", "+18.2% rev"],
+          ["Derived adj. EBITDA loss", "Consolidated", "−7,504", "−5,891", "−21.5%"],
+          ["Flipkart Internet rev / net", "Standalone", "20,493 / −1,494", "16,295 / −5,498", "−19% rev"],
+          ["Myntra rev / net", "Standalone", "6,064 / +549", "5,243 / −579", "−13.5% rev"],
+          ["Cleartrip rev / net", "Standalone", "164 / −628", "198 / −805", "+20.8% rev"],
+          ["super.money rev / net", "Standalone", "89 / −148", "292 / −264", "+228% rev"],
+          ["Ekart rev / net", "Standalone", "13,779 / −1,508", "13,194 / −26", "Loss −98%"]
+        ],
+        "widths": [3.1, 1.5, 2.5, 2.5, 2.23]
+      }},
+      {"type": "rect", "x": 0.75, "y": 4.48, "w": 11.83, "h": 2.08, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "image", "x": 0.85, "y": 4.53, "w": 11.63, "h": 1.98, "path": "charts_embed/appendix_entity_fy25_fy26.png", "alt": "FY25 vs FY26 standalone revenue and net profit/loss bar charts for Myntra, Cleartrip, super.money, and Ekart", "fit": "contain"}
+    ]
   },
   {
-    "layout": "heatmap",
-    "tone": "alt",
+    "layout": "image",
+    "tone": "light",
     "kicker": "Appendix A2 · Quick-commerce sensitivity",
-    "title": "Tier-2 dark-store daily profit turns positive only above 800–1,100 orders and higher AOV",
-    "columns": ["Rs 350 AOV", "Rs 450 AOV", "Rs 550 AOV", "Rs 650 AOV"],
-    "rows": [
-      {"name": "600 orders/day", "values": [-3.0, 10.2, 23.4, 36.6]},
-      {"name": "800 orders/day", "values": [0.0, 17.6, 35.2, 52.8]},
-      {"name": "1,100 orders/day", "values": [4.5, 28.7, 52.9, 77.1]},
-      {"name": "1,300 orders/day", "values": [7.5, 36.1, 64.7, 93.3]}
+    "title": "Tier-2 dark stores break even only above 800 orders per day and higher AOV",
+    "image": {
+      "path": "charts_embed/appendix_minutes_heatmap.png",
+      "alt": "Heatmap showing Tier-2 dark store daily profit in Rs thousands across 600 to 1,300 orders per day and Rs 350 to Rs 650 AOV",
+      "fit": "contain"
+    },
+    "subhead": "Key takeaways",
+    "text": "Daily profit = Orders x (AOV x 22% − Rs 62 delivery) − Rs 12,000 fixed cost (~40% below metro).",
+    "items": [
+      "At 600 orders/day and Rs 350 AOV, each store loses Rs 3,000/day",
+      "800 orders/day at Rs 350 AOV only breaks even at zero profit",
+      "Larger baskets (Rs 550+) or shared fulfilment deliver real margin"
     ],
-    "format": "{:+.1f}",
-    "color": "1B8A5A",
-    "source": "Illustrative model (Rs '000/day): 22% gross margin, Rs 62/order delivery, Rs 12,000/day Tier-2 fixed cost (~40% below metro).",
-    "notes": "Formula: Daily profit = Orders * (AOV * 22% - Rs 62) - Rs 12,000. This supports Slide 4: low-AOV, low-density Tier-2 dark stores barely clear fixed costs unless basket sizes rise or fixed costs are shared with marketplace fulfilment."
+    "source": "Sensitivity model built by Team The Mavericks using Fig. 10 broker cost estimates.",
+    "notes": "Supports Slide 4: spreading dark stores into low-adoption Tier-2 towns yields thin margins unless basket sizes rise or fixed costs are shared."
   },
   {
-    "layout": "sources",
-    "tone": "alt",
-    "kicker": "Appendix A3 · References",
-    "title": "Primary sources behind this deck",
-    "columns": 2,
-    "numbered": true,
-    "items": [
-      "ICC '27 Pre-Case Brief, Business Club, IIT Kharagpur (Dec 2026).",
-      "Bain & Company, How India Shops Online 2026 (Apr 2026).",
-      "Flipkart Stories: Zero Commission Fashion, Minutes 1,000 MFCs, Shopsy AI (2026).",
-      "MCA FY26 Consolidated Filings via Entrackr, Inc42, VieStories (Oct 2026).",
-      "Flipkart Internet FY25 Filings via Entrackr and Business Standard (Sep 2025).",
-      "Amazon India FY26 Filings & Zero Referral Fee Release (2026).",
-      "Meesho Q4 FY26 BSE Filings via Inc42 (2026).",
-      "Myntra, Cleartrip & super.money FY26 Filings via e4m, Inc42, Entrackr (2026).",
-      "West Bengal AAAR GST Ruling & Nov 1, 2026 5% no-ITC Notification.",
-      "AppsFlyer India E-Commerce Marketers Report (Q4 2025–Q2 2026)."
-    ],
-    "source": "Compiled from 28 articles and 25 financial sources in the team data room (Dec 2026).",
-    "notes": "All underlying articles, scraped tables, and chart images are archived in the team's data room."
+    "layout": "custom",
+    "tone": "light",
+    "kicker": "Appendix A3 · References (clickable hyperlinks)",
+    "title": "Primary web sources used across this case study",
+    "source": "Compiled from 28 articles and 25 financial sources in the team data room (click any link above in PowerPoint).",
+    "notes": "All titles below are real clickable hyperlinks in PowerPoint pointing to the exact source URLs archived in financial_data.md and article_data_source.md.",
+    "elements": [
+      {"type": "rect", "x": 0.75, "y": 1.82, "w": 5.75, "h": 4.70, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 0.95, "y": 1.94, "w": 5.35, "h": 0.28, "size": 9.8, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "Financial filings & peer results"},
+      {"type": "line", "x": 0.95, "y": 2.24, "w": 5.35, "color": "DFD7C8", "weight": 0.8},
+      {"type": "text", "x": 0.95, "y": 2.32, "w": 5.35, "h": 4.08, "size": 9.0, "color": "2563EB", "on": "FFFFFF", "text": "01. Entrackr: Flipkart Group FY26 (Rs 1.46L cr rev)\n02. Business Standard: FY26 Consolidated Results\n03. Flipkart Stories: Group Consolidated Financials\n04. Inc42: Flipkart FY26 Loss Narrows to Rs 8,468 cr\n05. Entrackr: Flipkart Internet FY25 (Rs 20,493 cr)\n06. Storyboard18: Flipkart Ad Income FY25 (Rs 6,317 cr)\n07. Inc42: Amazon India FY26 Report Card\n08. Inc42: Meesho Q4 & FY26 Results\n09. Inc42: Cleartrip FY26 Loss Rs 805 cr\n10. Entrackr: super.money FY26 (Rs 292 cr rev)\n11. Exchange4Media: Myntra FY26 Ad Spend +10.5%"},
+
+      {"type": "rect", "x": 6.82, "y": 1.82, "w": 5.76, "h": 4.70, "fill": "FFFFFF", "line": "DFD7C8", "radius": 0.02},
+      {"type": "text", "x": 7.02, "y": 1.94, "w": 5.36, "h": 0.28, "size": 9.8, "bold": true, "color": "0B2A6B", "on": "FFFFFF", "text": "Strategy, ops, tax & governance"},
+      {"type": "line", "x": 7.02, "y": 2.24, "w": 5.36, "color": "DFD7C8", "weight": 0.8},
+      {"type": "text", "x": 7.02, "y": 2.32, "w": 5.36, "h": 4.08, "size": 9.0, "color": "2563EB", "on": "FFFFFF", "text": "12. Amazon Press: 0% Referral Fees (12.5 cr+ items)\n13. TechCrunch: Flipkart Moves HQ Back to India\n14. Inc42: IPO Deferred to 2028, Rohit Bhagat CEO\n15. Outlook Business: Former CXOs Seek ESOP Fairness\n16. LiveLaw: CCPA Rs 5 Lakh Fine (Non-BIS Toys)\n17. Taxscan: AAAR GST Ruling on Delivery Charges\n18. Inc42: Walmart Probes Alleged Rs 150 cr Kickbacks\n19. Business Standard: Direct Lending NBFC Approval\n20. Upstox: Flipkart Minutes Tier-2 Economics\n21. AppsFlyer: India E-Commerce Marketing Report\n22. Inc42: Shadowfax & ABG Stake Exits"}
+    ]
   }
 ]
